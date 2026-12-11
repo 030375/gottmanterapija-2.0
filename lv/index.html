@@ -439,9 +439,11 @@
 
 
 
+<link rel="preload" as="image" fetchpriority="high" href="/img/ksenija-hero-medium.webp" imagesrcset="/img/ksenija-hero-small.webp 300w, /img/ksenija-hero-medium.webp 400w, /img/ksenija-hero-large.webp 800w" imagesizes="(max-width: 1023px) 280px, 420px" type="image/webp">
 <link rel="stylesheet" href="/style_gottman_conversion_optimized.min.css">
 <link rel="stylesheet" href="/relationship-outcomes.css">
-<link rel="stylesheet" href="/fonts/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="/fonts/fontawesome/css/all.min.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="/fonts/fontawesome/css/all.min.css"></noscript>
 <link rel="preload" as="font" href="/fonts/inter/inter-v19-latin-regular.woff2" type="font/woff2" crossorigin>
 <link rel="preload" as="font" href="/fonts/playfair-display/playfair-display-v39-latin-regular.woff2" type="font/woff2" crossorigin>
 
@@ -797,13 +799,11 @@ Kā tas darbojas
         <div class="hero-image animate-scale-in">
           <div class="hero-photo-card">
             <img
-              class="progressive-image"
-              src="/img/ksenija-hero-placeholder.webp"
-              data-src="/img/ksenija-hero-medium.webp"
-              data-srcset="/img/ksenija-hero-small.webp 300w, /img/ksenija-hero-medium.webp 400w, /img/ksenija-hero-large.webp 800w"
+              class="progressive-image loaded"
+              src="/img/ksenija-hero-medium.webp"
+              srcset="/img/ksenija-hero-small.webp 300w, /img/ksenija-hero-medium.webp 400w, /img/ksenija-hero-large.webp 800w"
               sizes="(max-width: 1023px) 280px, 420px"
-              alt="Ksēnija Bodrihina — ģimenes psiholoģe Rīgā"
-              fetchpriority="high"
+              alt="Ksēnija Bodrihina — ģimenes psiholoģe Rīgā" fetchpriority="high" decoding="async"
               width="400"
               height="500"
             >
@@ -1186,6 +1186,7 @@ Kā tas darbojas
 <div class="infidelity-content">
 <div class="infidelity-icon"><i class="fas fa-hand-holding-heart"></i></div>
 <h2 id="infidelity-heading">Vai attiecības pēc neuzticības ir iespējams saglabāt?</h2>
+<p><a href="/lv/paru-terapija-pec-neuzticibas/" style="font-weight:700;text-decoration:underline;text-underline-offset:4px">Pāru terapija pēc neuzticības Rīgā un tiešsaistē →</a></p>
 <p>Neuzticība var būt dziļa pieķeršanās trauma, taču <strong>tas ne vienmēr nozīmē attiecību beigas</strong>. Gotmana metodē tiek izmantoti trīs uzticēšanās atjaunošanas posmi pēc nodevības: <em>Atbildības uzņemšanās (Atone)</em>, <em>Saskaņošanās (Attune)</em> un <em>Pieķeršanās stiprināšana (Attach)</em>.</p>
 <p>Ja abi esat gatavi strādāt pie attiecību saglabāšanas, es palīdzēšu veidot drošu vidi, lai pārrunātu sāpes, izprastu notikušo un soli pa solim veidotu jūsu <strong>«laulību 2.0»</strong> — ar jaunu, dziļāku savstarpēju uzticēšanos.</p>
 <a class="btn btn-primary btn-infidelity" href="https://wa.me/37126037277?text=Labdien!%20V%C4%93lamies%20konsult%C4%81ciju%20par%20attiec%C4%ABbu%20atjauno%C5%A1anu%20p%C4%93c%20uztic%C4%93%C5%A1an%C4%81s%20zuduma%20vai%20neuztic%C4%ABbas." rel="noopener" target="_blank">
