@@ -1644,27 +1644,7 @@ Kā tas darbojas
 </div>
 </div>
 </footer> 
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  (function () {
-    var loaded = false;
-    function loadGtag() {
-      if (loaded) return;
-      loaded = true;
-      var s = document.createElement('script');
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17591249605';
-      s.async = true;
-      document.head.appendChild(s);
-      gtag('js', new Date());
-      gtag('config', 'AW-17591249605');
-    }
-    ['click','scroll','keydown','touchstart'].forEach(function (eventName) {
-      window.addEventListener(eventName, loadGtag, { once: true, passive: true });
-    });
-    setTimeout(loadGtag, 6000);
-  })();
-</script>
+
 <script defer src="/lv/articles-data.js"></script>
 <script defer src="/lv/script_gottman_conversion.js"></script>
 
@@ -1732,5 +1712,6 @@ Kā tas darbojas
 })();
 </script>
 
+<script defer src="/contact-measurement.js?v=20261223-2"></script>
 </body>
 </html>

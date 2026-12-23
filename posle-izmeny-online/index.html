@@ -408,5 +408,6 @@ summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;padding:22
  document.querySelectorAll('[data-choice]').forEach(function(button){button.addEventListener('click',function(){var data=answers[button.getAttribute('data-choice')];if(!data)return;document.querySelectorAll('[data-choice]').forEach(function(item){item.setAttribute('aria-pressed','false')});button.setAttribute('aria-pressed','true');title.textContent=data.title;body.textContent=data.body;link.textContent=data.link;link.setAttribute('href',data.url)})});
 })();
 </script>
+<script defer src="/contact-measurement.js?v=20261223-2"></script>
 </body>
 </html>

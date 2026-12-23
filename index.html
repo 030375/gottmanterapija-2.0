@@ -1652,28 +1652,8 @@
 <div class="premium-footer-language"><span aria-current="page">RU</span><span aria-hidden="true">/</span><a href="/lv/">LV</a></div>
 </div>
 </div>
-</footer> <!-- Google tag (gtag.js): загружаем после первого взаимодействия или с большой задержкой -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  (function () {
-    var loaded = false;
-    function loadGtag() {
-      if (loaded) return;
-      loaded = true;
-      var s = document.createElement('script');
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17591249605';
-      s.async = true;
-      document.head.appendChild(s);
-      gtag('js', new Date());
-      gtag('config', 'AW-17591249605');
-    }
-    ['click','scroll','keydown','touchstart'].forEach(function (eventName) {
-      window.addEventListener(eventName, loadGtag, { once: true, passive: true });
-    });
-    setTimeout(loadGtag, 6000);
-  })();
-</script>
+</footer>
+
 <script defer src="articles-data.js"></script>
 <script defer src="script_gottman_conversion.js"></script>
 
@@ -1741,5 +1721,6 @@
 })();
 </script>
 
+<script defer src="/contact-measurement.js?v=20261223-2"></script>
 </body>
 </html>

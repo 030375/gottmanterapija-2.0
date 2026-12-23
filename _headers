@@ -30,3 +30,13 @@
 
 /lv/llms.txt
   Content-Type: text/plain; charset=utf-8
+
+/contact-measurement/
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/analytics-measurement/
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

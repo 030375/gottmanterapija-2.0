@@ -56,41 +56,12 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 4. ОТСЛЕЖИВАНИЕ КОНВЕРСИЙ (WhatsApp) ===
-    function initConversionTracking() {
-        document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
-            link.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                const url = link.getAttribute('href');
-                let eventLabel = 'whatsapp_click';
-                if (url.includes('Парную')) eventLabel = 'whatsapp_couple';
-                else if (url.includes('Индивидуальную')) eventLabel = 'whatsapp_individual';
-                
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Конверсия',
-                    'event_label': eventLabel
-                });
-            });
-        });
-
-        document.querySelectorAll('.js-start-test-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Конверсия',
-                    'event_label': 'Нажатие_Теста'
-                });
-            });
-        });
-    }
+    // Contact measurement handled by /contact-measurement.js.
 
     // === 5. ИНИЦИАЛИЗАЦИЯ ===
     initMobileMenu();
     initProgressiveImage();
     initSmoothScroll();
-    initConversionTracking();
 
     // Ленивая загрузка секций (оставляем вашу логику, она отличная)
     const lazySections = [

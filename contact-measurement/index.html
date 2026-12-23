@@ -1,0 +1,35 @@
+<!doctype html><html lang="lv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Contact</title></head><body style="font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:12vh auto;padding:24px"><p>Atveram WhatsApp… / Открываем WhatsApp…</p><p><a id="fallback" href="https://wa.me/37126037277" rel="noreferrer">Turpināt / Продолжить</a></p><script>
+(()=>{'use strict';const generic='https://wa.me/37126037277';let destination=generic, finished=false, transferValid=false;
+const go=()=>{if(finished)return;finished=true;location.replace(destination);};
+try {
+ const token=location.hash.slice(1);const key='gottman_contact_transfer_v1:'+token;
+ if(/^[a-f0-9-]{36}$/i.test(token)){const entry=JSON.parse(localStorage.getItem(key)||'null');localStorage.removeItem(key);if(entry&&entry.expires>=Date.now()){const u=new URL(entry.destination);if(u.protocol==='https:'&&u.hostname==='wa.me'&&u.pathname==='/37126037277'){destination=u.href;transferValid=true;}}}
+ history.replaceState(null,'',location.pathname+location.search);
+ const q=new URLSearchParams(location.search), entries=[...q.entries()];
+ const attributionValid=entries.length===1&&['gclid','gbraid','wbraid'].includes(entries[0][0])&&/^[A-Za-z0-9._~-]{6,512}$/.test(entries[0][1]);
+ if(!transferValid){document.querySelector('p').textContent='Turpināt WhatsApp / Продолжить в WhatsApp';return;}
+ const runAds=!document.referrer&&attributionValid&&localStorage.getItem('gottman_measurement_v1')==='yes';
+ const runGA=!document.referrer&&localStorage.getItem('gottman_analytics_v1')==='yes';
+ if(!runAds&&!runGA){go();return;}
+ let pending=Number(runAds)+Number(runGA);const once=()=>{let called=false;return()=>{if(called)return;called=true;if(--pending===0)go();}};
+ const gaDone=once(),adsDone=once();
+ if(runGA){
+  const frame=document.createElement('iframe');frame.setAttribute('sandbox','allow-scripts');frame.setAttribute('referrerpolicy','no-referrer');frame.setAttribute('title','Analytics');frame.setAttribute('aria-hidden','true');frame.style.display='none';let closed=false;
+  const end=()=>{if(closed)return;closed=true;window.removeEventListener('message',onMessage);frame.remove();gaDone();};
+  const onMessage=e=>{if(e.source===frame.contentWindow&&e.origin==='null'&&e.data==='gottman-ga-done')end();};
+  window.addEventListener('message',onMessage);frame.onload=()=>frame.contentWindow.postMessage('whatsapp_click','*');frame.src='/analytics-measurement/';document.body.append(frame);setTimeout(end,1200);
+ }
+ if(runAds){
+  window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+  const denied={ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
+  gtag('consent','default',denied);gtag('consent','update',{...denied,ad_storage:'granted',ad_user_data:'granted'});
+  gtag('set','allow_ad_personalization_signals',false);gtag('set','ads_data_redaction',true);
+  gtag('js',new Date()); const neutral=location.origin+location.pathname+location.search;
+  gtag('config','AW-17591249605',{allow_ad_personalization_signals:false,allow_google_signals:false,send_page_view:false,page_location:neutral,page_referrer:'',page_title:'Contact'});
+  gtag('event','conversion',{send_to:'AW-17591249605/Whh2CKXqyNIdEMXVlMRB',page_location:neutral,page_referrer:'',page_title:'Contact',event_callback:adsDone,event_timeout:800});
+  const s=document.createElement('script');s.async=true;s.referrerPolicy='no-referrer';s.src='https://www.googletagmanager.com/gtag/js?id=AW-17591249605';s.onerror=adsDone;document.head.append(s);
+ }
+ setTimeout(go,1200);
+ }catch(_){if(transferValid)go();}
+})();
+</script></body></html>
