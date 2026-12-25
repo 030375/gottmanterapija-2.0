@@ -64,11 +64,11 @@ document.addEventListener('DOMContentLoaded', function () {
     initSmoothScroll();
 
     // Ленивая загрузка секций (оставляем вашу логику, она отличная)
-    const lazySections = [
+    initTestModal(); initArticleLoader(); const lazySections = [
         { id: 'diploma-carousel', init: initCarousel },
-        { id: 'testModal', init: initTestModal },
+        
         { id: 'faq', init: initFaqAccordion },
-        { id: 'articles', init: initArticleLoader }
+        
     ];
 
     const observer = new IntersectionObserver((entries, obs) => {
