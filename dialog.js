@@ -66,3 +66,29 @@ const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{
  if(e.isIntersecting){e.target.classList.add('seen');reveal.unobserve(e.target)}
 }),{threshold:.12});
 document.querySelectorAll('.model,.repair,.journey,.roads').forEach(n=>reveal.observe(n));
+
+(() => {
+  const pair = document.querySelector('.journey');
+  if (!pair) return;
+  const steps = [...pair.querySelectorAll('.pair-steps button')];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let timers = [];
+  function select(step) {
+    pair.dataset.step = step;
+    steps.forEach((button, i) => button.setAttribute('aria-pressed', String(i === step)));
+  }
+  function stop() {
+    observer.disconnect();
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+  const observer = new IntersectionObserver(entries => {
+    if (!entries.some(entry => entry.intersectionRatio >= 0.45)) return;
+    observer.disconnect();
+    timers = [setTimeout(() => select(1), 900), setTimeout(() => select(2), 3200)];
+  }, {threshold: .45});
+  steps.forEach((button, i) => button.addEventListener('click', () => { stop(); select(i); }));
+  if (reduced.matches) select(1);
+  else observer.observe(pair);
+  reduced.addEventListener('change', stop);
+})();
