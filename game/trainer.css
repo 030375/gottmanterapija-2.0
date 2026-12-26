@@ -68,12 +68,10 @@ a{color:var(--accent-dark)}
 .mini-progress span{background:linear-gradient(90deg,#e11d48,#a638aa);border-radius:30px}
 .mini-answers{display:grid;gap:11px;margin:22px 0}
 .mini-answers .answer{display:flex;align-items:center;gap:13px;width:100%;min-height:67px;border:1px solid #e9d7df;border-radius:15px;padding:13px 16px;background:#fff;box-shadow:0 4px 12px #e9d0da12;color:#243149;cursor:pointer;transition:all .18s;text-align:left;font-size:14px}
-.mini-answers .answer-index{display:grid;place-items:center;min-width:30px;height:30px;border-radius:10px;background:#fff0f4;color:#b73b63;font-size:13px;font-weight:800}
 .mini-answers .answer-copy{flex:1}
 .mini-answers .answer-check{width:22px;height:22px;border:1.5px solid #e5bacb;border-radius:50%;display:grid;place-items:center;flex:none;font-size:12px}
 .mini-answers .answer:hover:not(:disabled),.mini-answers .answer:focus-visible{border-color:#df7297;background:#fff8fb;transform:translateY(-1px)}
 .mini-answers .answer.selected{background:#fff1f5;border:2px solid #db4775;color:#801c46;box-shadow:0 7px 17px #e6508730}
-.mini-answers .answer.selected .answer-index{background:#e11d48;color:white}
 .mini-answers .answer.selected .answer-check{background:#e11d48;border-color:#e11d48;color:white}
 .mini-answers .answer:disabled{cursor:default;opacity:.85}
 .mini-answers .answer.selected:disabled{opacity:1}
@@ -137,3 +135,8 @@ a{color:var(--accent-dark)}
 @media(max-width:740px){.trainer-nav{min-height:64px}.nav-links-trainer .nav-method{display:none}.hero{grid-template-columns:1fr;gap:25px;padding:34px 0}.hero-art{min-height:240px;max-width:520px;width:100%;margin:auto}.hero-art svg{max-height:275px}.float-label.top{top:16px}.float-label.bottom{bottom:16px}.intro-options{grid-template-columns:1fr}.intro-options button{min-height:89px;flex-direction:row;align-items:center;padding:15px 46px 15px 14px}.topic-icon{width:52px;height:52px;flex:none}.topic-copy{flex:1}.topic-arrow{right:15px;bottom:35px}.learning-section .lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-section .lesson{min-height:155px}}
 @media(max-width:520px){.wrap{padding-left:15px;padding-right:15px}.trainer-nav{gap:8px}.trainer-brand{font-size:13px}.brand-mark{height:36px;width:36px;font-size:18px}.nav-links-trainer a{font-size:12px}.nav-links-trainer{gap:10px}.hero{padding:27px 0}.hero h1{font-size:clamp(2rem,10vw,2.75rem)}.hero .subtitle{font-size:15px}.hero-actions{display:grid;grid-template-columns:1fr}.hero-art{min-height:215px;border-radius:24px}.hero-art svg{max-height:237px}.float-label{font-size:10px;padding:7px 10px}.intro{padding:20px 17px;border-radius:23px}.intro-profile{grid-template-columns:58px 1fr;gap:10px;padding:12px}.intro-profile img{height:58px;width:58px}.intro-profile h2{font-size:22px}.intro-profile .intro-note{font-size:11px}.intro-result{padding:20px 15px}.intro-result .mini-actions{grid-template-columns:1fr}.mini-actions>*{min-height:50px!important}.learning-section{padding:18px 14px;border-radius:23px}.learning-section .lessons{grid-template-columns:1fr}.learning-section .lesson{flex-direction:row;min-height:105px;gap:14px;align-items:center}.learning-section .lesson span:first-child{flex:none}.learning-section .lesson strong{font-size:14px}.learning-section .panel{padding:19px 14px}.site-footer{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;transform:none!important}}
+
+/* Keep guidance beside the choice it describes. */
+.wrap .answer-hint{margin:12px 0 16px;padding:12px 16px;border-radius:14px;background:#fff0f5;color:#63324a;font-size:15px;line-height:1.55;text-align:left}
+.answer-hint strong{display:block;color:#8f224e}
+.mini-answers .answer.selected .answer-check{box-shadow:inset 0 0 0 4px white}
