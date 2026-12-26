@@ -274,3 +274,36 @@
 .atelier .repair{mix-blend-mode:multiply;isolation:isolate}
 .atelier .repair .glass{mask-image:radial-gradient(ellipse 52% 54%,#000 76%,transparent 99%)}
 .atelier .infidelity-banner .repair:before{inset:23% -1%;z-index:2}
+
+/* Mobile relationship house: show the selected note in the viewport. */
+html:has(.floor-note[open]),body:has(.floor-note[open]){overflow:hidden;overscroll-behavior:none}
+.atelier .floor-note{
+  position:fixed;inset:0;margin:auto;padding:0;border:1px solid #fff;
+  width:min(430px,calc(100% - 28px));height:fit-content;
+  max-height:calc(100vh - 36px);max-height:calc(100dvh - 36px);
+  overflow:auto;overscroll-behavior:contain;border-radius:26px;
+  color:var(--ink);background:rgba(255,250,247,.96);
+  box-shadow:0 22px 65px #30102540;text-align:left;
+}
+.floor-note::backdrop{background:rgba(48,22,44,.39);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px)}
+.floor-card{padding:0 22px 21px;background:radial-gradient(ellipse at 0 0,color-mix(in srgb,var(--tone) 28%,transparent),transparent 65%)}
+.floor-top,.floor-actions,.floor-position,.floor-card button{display:flex;align-items:center}
+.floor-top,.floor-actions{justify-content:space-between;gap:8px}
+.floor-top{padding:13px 0 9px}
+.floor-position{gap:9px;color:#74263f;font:700 12px/1.35 system-ui;letter-spacing:.11em;text-transform:uppercase}
+.floor-position:before{content:'';width:18px;height:10px;border-radius:3px;background:var(--tone);box-shadow:0 3px 0 #7f43642e}
+.floor-card button{justify-content:center;gap:8px;cursor:pointer;min-height:44px;border-radius:24px;color:var(--wine);font:600 15px/1.2 system-ui;background:#fff9;border:1px solid #902f5033;padding:0 15px}
+.floor-card button:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
+.floor-card .floor-close{width:44px;padding:0;font:400 27px/1 Arial}
+.floor-card h3{margin:0 0 12px;color:var(--wine);font:600 clamp(28px,8vw,36px)/1.08 var(--face);overflow-wrap:anywhere}
+.floor-card p{margin:0;color:var(--ink);font:400 17px/1.55 system-ui}
+.floor-actions{margin-top:20px;padding-top:16px;border-top:1px solid #902f5024;flex-wrap:wrap}
+.floor-actions .floor-next{background:var(--wine);color:white}
+@media(max-height:500px){
+  .floor-top{padding:5px 0}.floor-card{padding:0 16px 10px}.floor-actions{margin-top:10px;padding-top:9px}
+  .floor-card h3{font-size:26px;margin-bottom:6px}.floor-card p{font-size:16px;line-height:1.4}
+}
+@media(prefers-reduced-motion:no-preference){
+  .floor-note[open]{animation:floor-appear .2s ease-out}
+  @keyframes floor-appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+}
