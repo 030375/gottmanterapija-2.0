@@ -26,23 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 2. ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЙ ===
-    function initProgressiveImage() { 
-        const heroImage = document.querySelector('.progressive-image');
-        if (!heroImage) return;
-        // The hero now has a real responsive src/srcset in HTML; no second JS image load needed.
-        if (heroImage.classList.contains('loaded')) return;
-
-        const highResImage = new Image();
-        highResImage.onload = () => {
-            heroImage.src = heroImage.dataset.src;
-            if (heroImage.dataset.srcset) heroImage.srcset = heroImage.dataset.srcset;
-            heroImage.classList.add('loaded');
-        };
-        highResImage.src = heroImage.dataset.src;
-        if (heroImage.dataset.srcset) highResImage.srcset = heroImage.dataset.srcset;
-    }
-
     // === 3. ПЛАВНЫЙ СКРОЛЛ ===
     function initSmoothScroll() {
         document.querySelectorAll('a[href^="#"]:not([href="#"]):not(.js-start-test-btn)').forEach(anchor => {
@@ -60,7 +43,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // === 5. ИНИЦИАЛИЗАЦИЯ ===
     initMobileMenu();
-    initProgressiveImage();
     initSmoothScroll();
 
     // Ленивая загрузка секций (оставляем вашу логику, она отличная)
@@ -480,28 +462,3 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 });
-
-// =================================================================================
-// === 5. ГЛОБАЛЬНАЯ ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЯ (Fallback) =================
-// =================================================================================
-const topHeroImage = document.querySelector('.progressive-image');
-
-if (topHeroImage) {
-  // Создаем в памяти новое изображение, чтобы загрузить его в фоне
-  const highResImage = new Image();
-  const highResSrc = topHeroImage.dataset.src;
-  const highResSrcset = topHeroImage.dataset.srcset;
-
-  // Как только качественное изображение загрузится в памяти...
-  highResImage.onload = function() {
-    // ...подменяем атрибуты у видимого изображения
-    topHeroImage.src = highResSrc;
-    if (highResSrcset) topHeroImage.srcset = highResSrcset;
-    // И добавляем класс для удаления размытия
-    topHeroImage.classList.add('loaded');
-  };
-
-  // Запускаем загрузку качественного изображения в памяти
-  highResImage.src = highResSrc;
-  if (highResSrcset) highResImage.srcset = highResSrcset;
-}
