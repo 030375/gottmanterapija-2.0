@@ -66,3 +66,14 @@ const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{
  if(e.isIntersecting){e.target.classList.add('seen');reveal.unobserve(e.target)}
 }),{threshold:.12});
 document.querySelectorAll('.model,.repair,.journey,.roads').forEach(n=>reveal.observe(n));
+
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const marks = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      target.classList.add('entered');
+      marks.unobserve(target);
+    }
+  }, {threshold: .2});
+  document.querySelectorAll('.thread-mark').forEach(mark => marks.observe(mark));
+}

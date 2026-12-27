@@ -314,3 +314,30 @@ html:has(.floor-note[open]),body:has(.floor-note[open]){overflow:hidden;overscro
 .pair-steps span:first-child{text-align:left}
 .pair-steps span:last-child{text-align:right}
 @media(max-width:760px){.journey{margin-top:24px}.atelier .journey .pair-steps{font-size:clamp(11px,3vw,13px)}}
+
+/* Line illustrations for the introduction, trust strip and credentials */
+.atelier .thread-mark{display:block;flex:none;overflow:visible}
+.atelier .actions .thread-mark{display:inline-block;vertical-align:middle;margin:-3px 4px 0 0}
+.atelier .trust-modern .badges-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important}
+.atelier .trust-modern .badge-item{display:flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;text-align:left!important}
+.atelier .trust-modern .badge-icon{width:42px!important;height:42px!important;margin:0!important;flex:none!important}
+.atelier .trust-modern .badge-text{margin:0!important;text-align:left!important;max-width:190px;line-height:1.45!important}
+.atelier #about .education-item{display:flex!important;align-items:flex-start!important;gap:12px!important}
+.atelier #about .education-item>div{min-width:0;overflow-wrap:anywhere}
+.atelier #about .education-item h5{margin:7px 0 10px!important;line-height:1.35!important}
+@media(max-width:1020px){
+.atelier .trust-modern .badges-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.atelier .trust-modern .badge-item{justify-content:flex-start!important}
+}
+@media(max-width:600px){
+.atelier .trust-modern .badges-grid{gap:20px 10px!important}
+.atelier .trust-modern .badge-item{flex-direction:column!important;gap:6px!important}
+.atelier .trust-modern .badge-text{text-align:center!important;overflow-wrap:anywhere;font-size:13px!important}
+}
+@keyframes thread-reveal{from{stroke-dashoffset:1;opacity:0}to{stroke-dashoffset:0;opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.thread-mark.entered path{stroke-dasharray:1 1;animation:thread-reveal .85s ease-out backwards}
+.thread-mark.entered path+path{animation-delay:.19s}
+.thread-mark path+path{transition:transform .45s ease}
+:is(.badge-item,.education-item,.actions>a,.actions>button):is(:hover,:focus-within) .thread-mark path+path{transform:translateY(-2px)}
+}
