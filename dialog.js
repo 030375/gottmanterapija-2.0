@@ -72,23 +72,41 @@ document.querySelectorAll('.model,.repair,.journey,.roads').forEach(n=>reveal.ob
   if (!pair) return;
   const steps = [...pair.querySelectorAll('.pair-steps button')];
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  let timers = [];
+  const svg = pair.querySelector('.duet');
+  if (!svg || !svg.getAnimations) return;
+  const animations = svg.getAnimations({subtree:true});
+  if (!animations.length) return;
+  let manual = false, visible = false, timer;
   function select(step) {
     pair.dataset.step = step;
     steps.forEach((button, i) => button.setAttribute('aria-pressed', String(i === step)));
   }
-  function stop() {
-    observer.disconnect();
-    timers.forEach(clearTimeout);
-    timers = [];
+  function show(step) {
+    clearInterval(timer);
+    pair.classList.remove('is-playing');
+    animations.forEach(a => { a.currentTime = [1500, 3600, 6500][step]; });
+    select(step);
   }
-  const observer = new IntersectionObserver(entries => {
-    if (!entries.some(entry => entry.intersectionRatio >= 0.45)) return;
-    observer.disconnect();
-    timers = [setTimeout(() => select(1), 900), setTimeout(() => select(2), 3200)];
-  }, {threshold: .45});
-  steps.forEach((button, i) => button.addEventListener('click', () => { stop(); select(i); }));
-  if (reduced.matches) select(1);
-  else observer.observe(pair);
-  reduced.addEventListener('change', stop);
+  function sync() {
+    const t = animations[0].currentTime % 12000;
+    const step = t < 2800 || t >= 9700 ? 0 : t < 5050 || t >= 8750 ? 1 : 2;
+    if (Number(pair.dataset.step) !== step) select(step);
+  }
+  function update() {
+    clearInterval(timer);
+    if (manual) return;
+    if (reduced.matches) return show(2);
+    pair.classList.toggle('is-playing', visible);
+    if (visible) timer = setInterval(sync, 150);
+  }
+  steps.forEach((button, i) => button.addEventListener('click', () => {
+    manual = true;
+    show(i);
+  }));
+  new IntersectionObserver(([entry]) => {
+    visible = entry.intersectionRatio >= .25;
+    update();
+  }, {threshold:.25}).observe(pair);
+  reduced.addEventListener('change', update);
+  update();
 })();

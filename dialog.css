@@ -165,7 +165,7 @@
 .seen.repair .glass{animation:join 2s both ease-out}
 .seen.repair .glass+.glass{--offset:10%}
 @keyframes join{from{transform:translateX(var(--offset,-10%))}}
-.seen path{stroke-dasharray:1500;animation:draw 2.8s both ease-out}
+.seen:not(.journey) path{stroke-dasharray:1500;animation:draw 2.8s both ease-out}
 @keyframes draw{from{stroke-dashoffset:1500}}
 }
 @media(max-width:1020px){
@@ -310,18 +310,7 @@ html:has(.floor-note[open]),body:has(.floor-note[open]){overflow:hidden;overscro
 
 /* The relationship journey follows the three existing stages. */
 .journey{--rose:#f8bdd5;--gold:#f7d598}
-.journey svg{display:block;overflow:visible}
-.journey.seen path{animation:none;stroke-dasharray:none}
-.pair-her,.pair-him{transition:transform 1.48s cubic-bezier(.37,0,.2,1)}
-.pair-her{transform-origin:180px 145px;transform:translateX(-48px) rotate(-5deg)}
-.pair-him{transform-origin:369px 146px;transform:translateX(39px) rotate(4deg)}
-.pair-halo{opacity:.08;transition:opacity 1.4s}
-.journey[data-step="1"] .pair-her{transform:translateX(-20px)}
-.journey[data-step="1"] .pair-him{transform:translateX(17px)}
-.journey[data-step="1"] .pair-halo{opacity:.45}
-.journey[data-step="2"] .pair-her{transform:translateX(18px) rotate(8deg)}
-.journey[data-step="2"] .pair-him{transform:translateX(-16px) rotate(-6deg)}
-.journey[data-step="2"] .pair-halo{opacity:1}
+.journey .duet{display:block;width:100%;height:auto;overflow:hidden}
 .atelier .journey .pair-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:8px 0 0}
 .pair-steps button{position:relative;cursor:pointer;background:none;border:0;color:#ead6cb;font:500 13px/1.35 system-ui;padding:20px 2px 4px;min-height:48px;transition:color .4s}
 .pair-steps button:before,.pair-steps button:after{content:"";position:absolute;top:8px;left:0;right:0;height:1px;background:#ffe0cb55}
@@ -331,5 +320,5 @@ html:has(.floor-note[open]),body:has(.floor-note[open]){overflow:hidden;overscro
 .pair-steps button[aria-pressed=true]:after{background:var(--gold);box-shadow:0 0 0 5px #f7d59820,0 0 16px #f7d598bf}
 .pair-steps button:is(:hover,[aria-pressed=true]){color:#ffe2ab}
 .pair-steps button:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-@media(max-width:760px){.journey{margin-top:24px}.pair-steps button{font-size:clamp(11px,3vw,13px)}.journey svg{stroke-width:2.2}}
+@media(max-width:760px){.journey{margin-top:24px}.pair-steps button{font-size:clamp(11px,3vw,13px)}}
 @media(prefers-reduced-motion:reduce){.journey *,.pair-steps button:after{transition:none!important}}
