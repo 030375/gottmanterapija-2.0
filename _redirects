@@ -14,3 +14,11 @@
 /Psiholog.html /psiholog 301
 /lv/Psihologs.html /lv/psihologs 301!
 /lv/Psihologs /lv/psihologs 301
+# Legacy indexed URLs: retain one-to-one permanent redirects
+/home/ / 301
+/ru/semejnyj-psiholog-riga /semejnyj-psiholog-riga.html 301
+/ru/intensiv /#services 301
+/ru/articles/den-surka /articles/den-surka 301
+/ru/psiholog /psiholog 301
+/ru/7_principov /7_principov 301
+/ru/articles/on-ne-slyshit /articles/on-ne-slyshit.html 301
