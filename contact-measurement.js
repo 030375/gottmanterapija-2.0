@@ -45,7 +45,7 @@
   const panel=document.createElement('section');panel.id='gm-consent';panel.setAttribute('aria-label',strings.title);panel.hidden=true;
   const element=(tag,cls,label)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(label)e.textContent=label;return e;};
   const button=(label,fn,primary=false)=>{const b=element('button',primary?'gm-primary':'',label);b.type='button';b.addEventListener('click',fn);return b;};
-  const policy=()=>{const a=element('a','',strings.privacy);a.href=lv?'/privacy.html#measurement-lv':'/privacy.html#measurement';return a;};
+  const policy=()=>{const a=element('a','',strings.privacy);a.href=lv?'/lv/privacy.html#measurement-lv':'/privacy.html#measurement';return a;};
   const decided=v=>v==='yes'||v==='no';
   const compact=element('div','gm-inner'),copy=element('div','gm-copy'),actions=element('div','gm-actions');
   const intro=element('p','',strings.summary+' ');intro.append(policy());copy.append(element('strong','',strings.title),intro);
