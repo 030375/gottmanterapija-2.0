@@ -1,6 +1,4 @@
-﻿
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
@@ -11,13 +9,13 @@
 <!-- ОБНОВЛЕННЫЕ КЛЮЧЕВЫЕ СЛОВА (KEYWORDS) -->
 <meta content="семейный психолог в Риге, психолог для пар Рига, метод Готтмана, парная терапия, восстановление доверия, конфликты в отношениях, психолог после измены" name="keywords"/>
 <meta content="Ксения Бодрихина" name="author"/>
-<link rel="canonical" href="https://gottmanterapija.lv/"/>
-<link rel="alternate" hreflang="ru-LV" href="https://gottmanterapija.lv/"/>
-<link rel="alternate" hreflang="lv-LV" href="https://gottmanterapija.lv/lv/"/>
-<link rel="alternate" hreflang="x-default" href="https://gottmanterapija.lv/"/>
+<link href="https://gottmanterapija.lv/" rel="canonical"/>
+<link href="https://gottmanterapija.lv/" hreflang="ru-LV" rel="alternate"/>
+<link href="https://gottmanterapija.lv/lv/" hreflang="lv-LV" rel="alternate"/>
+<link href="https://gottmanterapija.lv/" hreflang="x-default" rel="alternate"/>
 <meta content="website" property="og:type"/>
-<meta property="og:locale" content="ru_RU"/>
-<meta property="og:locale:alternate" content="lv_LV"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta content="lv_LV" property="og:locale:alternate"/>
 <meta content="https://gottmanterapija.lv/" property="og:url"/>
 <meta content="Семейный психолог в Риге | Парная терапия по методу Готтмана" property="og:title"/>
 <meta content="Профессиональная семейная и парная терапия по методу Готтмана" property="og:description"/>
@@ -36,7 +34,7 @@
 <!-- Предзагрузка ключевых ресурсов -->
 <link as="font" crossorigin="" href="fonts/inter/inter-v19-latin-regular.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="fonts/playfair-display/playfair-display-v39-latin-regular.woff2" rel="preload" type="font/woff2"/>
-<link as="image" fetchpriority="high" href="img/ksenija-hero-medium.webp" imagesizes="(max-width: 1023px) 280px, 420px" imagesrcset="img/ksenija-hero-small.webp 300w, img/ksenija-hero-medium.webp 400w, img/ksenija-hero-large.webp 800w" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="img/ksenija-hero-medium.webp" imagesizes="(max-width:760px) 290px, 490px" imagesrcset="img/ksenija-hero-small.webp 300w, img/ksenija-hero-medium.webp 600w, img/ksenija-hero-large.webp 800w" rel="preload" type="image/webp"/>
 <!-- Подключение стилей иконок: не блокируем первый рендер -->
 <link href="fonts/fontawesome/css/all.min.css" media="print" onload="this.media='all'" rel="stylesheet"/>
 <noscript><link href="fonts/fontawesome/css/all.min.css" rel="stylesheet"/></noscript>
@@ -68,7 +66,13 @@
           "name": "Professional psychologist certificate No. 1300777",
           "identifier": "1300777",
           "credentialCategory": "Professional certification",
-          "url": "https://www.viis.gov.lv/registri/psihologi?PersonFullName=ksenija+bodrihina&search=true"
+          "url": "https://www.viis.gov.lv/registri/psihologi?PersonFullName=ksenija+bodrihina&search=true",
+          "description": "Выдан 11.01.2024 Советом по сертификации психологов Латвии; действителен до 10.01.2031. Клиническая психология и психология здоровья.",
+          "subjectOf": {
+            "@type": "ImageObject",
+            "name": "Государственный сертификат психолога Ксении Бодрихиной № 1300777",
+            "contentUrl": "https://gottmanterapija.lv/img/psychologist-certificate-1300777.webp"
+          }
         },
         {
           "@type": "EducationalOccupationalCredential",
@@ -440,10 +444,8 @@
     @media (min-width: 1024px) { .hero-content { grid-template-columns: minmax(0,1fr) 420px; } }
     @media (max-width: 767px) { .hero-modern { min-height: 760px; } .navbar { min-height: 64px; } }
   </style>
-
-<link rel="stylesheet" href="/relationship-outcomes.css">
-
-<link rel="alternate" type="text/plain" href="/llms.txt" title="Сведения для поисковых и ИИ-систем">
+<link href="/relationship-outcomes.css" rel="stylesheet"/>
+<link href="/llms.txt" rel="alternate" title="Сведения для поисковых и ИИ-систем" type="text/plain"/>
 <style id="premium-calm-header-2026">
 /* Apple-like, colorful 2026 navigation exploration.
  * Visual-only desktop layer; original navbar DOM, links, mobile menu and handlers intact.
@@ -645,11 +647,12 @@
 }
 
 </style>
-<link rel="stylesheet" href="/premium-footer-2026.css">
-<link rel="stylesheet" href="/design-refinements-2026.css">
-<link rel="stylesheet" href="/compact-qualification-2026.css">
-</head>
-<body>
+<link href="/premium-footer-2026.css" rel="stylesheet"/>
+<link href="/design-refinements-2026.css" rel="stylesheet"/>
+<link href="/compact-qualification-2026.css" rel="stylesheet"/>
+<link href="/google-reviews-2026.css" rel="stylesheet"/>
+<link href="/type.css" rel="stylesheet"/><link href="/dialog.css?v=20261227-marks" rel="stylesheet"/></head>
+<body class="atelier">
 <!-- Модальное окно теста -->
 <div class="test-modal" id="testModal">
 <div class="modal-backdrop"></div>
@@ -703,7 +706,7 @@
           </a>
 </li>
 <li role="none">
-<a class="nav-link" href="semejnyj-psiholog-riga.html" role="menuitem"><i aria-hidden="true" class="fas fa-heart icon nav-icon"></i> Почему метод работает</a>
+<a class="nav-link" href="/semejnyj-psiholog-riga" role="menuitem"><i aria-hidden="true" class="fas fa-heart icon nav-icon"></i> Почему метод работает</a>
 </li>
 <li role="none">
 <a class="nav-link" href="#articles" role="menuitem">
@@ -719,187 +722,86 @@
 </ul>
 </div>
 </nav>
-
-
 <!-- Главная секция -->
 <main>
-  <section class="hero hero-modern" id="main-content">
-    <div class="container">
-      <div class="hero-content">
-
-        <!-- Текстовая часть -->
-        <div class="hero-copy animate-fade-in">
-
-          <div class="hero-kicker">
-            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
-            Семейный психолог в Риге
-          </div>
-
-          <h1 class="hero-title">
-            Семейный психолог в Риге — помощь парам вернуть доверие и близость
-          </h1>
-
-          <p class="hero-subtitle">
-            Ксения Бодрихина
-          </p>
-
-          <p class="hero-description">
-            Парная и семейная терапия по методу Готтмана — для пар, которые устали
-            ссориться, отдаляться и ходить по кругу одних и тех же проблем.
-          </p>
-
-          <div class="hero-highlight">
-            <i class="fas fa-certificate" aria-hidden="true"></i>
-            <span>
-              Сертифицированный клинический психолог, семейный психолог (психолог для пар) в Риге. Прошла обучение Gottman Method Couples Therapy Level 1 и Level 2, а также Treating Affairs and Trauma. Профессиональная помощь в преодолении кризисов, восстановления доверия после измен и возвращения близости.
-            </span>
-          </div>
-
-          <ul class="hero-stats" aria-label="Опыт и результаты">
-            <li class="stat-item">
-              <span class="stat-value">8+</span>
-              <span class="stat-label">лет опыта</span>
-            </li>
-            <li class="stat-item">
-              <span class="stat-value">1 + 2</span><span class="stat-label">уровни обучения</span>
-            </li>
-            <li class="stat-item">
-              <span class="stat-value">90 мин</span><span class="stat-label">парная консультация</span>
-            </li>
-          </ul>
-
-          <div class="hero-buttons">
-            <a
-              href="https://wa.me/37126037277?text=Здравствуйте!%20Я%20хочу%20записаться%20на%20консультацию%20на%20тему%20отношений"
-              class="btn btn-primary"
-              target="_blank"
-              rel="noopener"
-            >
-              <i class="fab fa-whatsapp icon btn-icon" aria-hidden="true"></i>
+<section class="opening" id="main-content"><div class="wrap spread">
+<div class="intro"><small>Семейный психолог в Риге</small><h1>Семейный психолог в Риге <em>— помощь парам вернуть доверие и близость</em></h1></div>
+<figure class="portrait"><div><img alt="Ксения Бодрихина — семейный психолог в Риге" class="progressive-image loaded" decoding="async" fetchpriority="high" height="500" sizes="(max-width:760px) 290px, 490px" src="img/ksenija-hero-medium.webp" srcset="img/ksenija-hero-small.webp 300w, img/ksenija-hero-medium.webp 600w, img/ksenija-hero-large.webp 800w" width="400"/></div><figcaption>Ксения Бодрихина<span>Метод Готтмана</span></figcaption></figure>
+<div class="lead"><p>Парная и семейная терапия по методу Готтмана — для пар, которые устали
+            ссориться, отдаляться и ходить по кругу одних и тех же проблем.</p><div class="actions"><a class="" href="https://wa.me/37126037277?text=Здравствуйте!%20Я%20хочу%20записаться%20на%20консультацию%20на%20тему%20отношений" rel="noopener" target="_blank">
+<i aria-hidden="true" class="fab fa-whatsapp icon btn-icon"></i>
               Записаться в WhatsApp
-            </a>
-
-<a class="btn btn-outline" href="semejnyj-psiholog-riga.html">
-<i class="fas fa-brain"></i>
+            </a><a class="" href="/semejnyj-psiholog-riga">
+<svg class="thread-mark mark-dialog" aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 48 48"><g stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="currentColor" d="M18 29H14L6 35L8 27C-1 16 8 6 21 6C32 6 38 12 37 19"/><path pathLength="1" stroke="currentColor" d="M24 35C14 26 23 16 34 18C45 19 48 30 40 36L42 42L34 38Q28 39 24 35Z"/></g></svg>
 Как это работает
-</a>
-            <a class="btn btn-outline" href="/game/?intro=1"><i class="fas fa-home icon btn-icon" aria-hidden="true"></i> 5 минут для ваших отношений — попробовать</a>
-            <button type="button" class="btn btn-outline js-start-test-btn">
-              <i class="fas fa-brain icon btn-icon" aria-hidden="true"></i>
+</a><a class="" href="/game/?intro=1"><svg class="thread-mark mark-house" aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 48 48"><g stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="currentColor" d="M4 23L24 6L44 23M10 19V39Q10 42 13 42H35Q38 42 38 39V19"/><path pathLength="1" stroke="currentColor" d="M24 34C4 21 22 17 24 24C26 17 44 21 24 34Z"/></g></svg> 5 минут для ваших отношений — попробовать</a><button class="js-start-test-btn" type="button">
+<svg class="thread-mark mark-test" aria-hidden="true" focusable="false" width="21" height="21" viewBox="0 0 48 48"><g stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="currentColor" d="M29 9H35Q39 9 39 13V38Q39 43 34 43H14Q9 43 9 38V13Q9 9 14 9H19M19 5H29V13H19Z M16 32H29"/><path pathLength="1" stroke="currentColor" d="M16 22L20 26L30 17"/></g></svg>
               Пройти тест отношений
-            </button>
-          </div>
-
-        </div>
-
-        <!-- Фото -->
-        <div class="hero-image animate-scale-in">
-          <div class="hero-photo-card">
-            <img
-              class="progressive-image"
-              src="img/ksenija-hero-placeholder.webp"
-              data-src="img/ksenija-hero-medium.webp"
-              data-srcset="img/ksenija-hero-small.webp 300w,
-                           img/ksenija-hero-medium.webp 400w,
-                           img/ksenija-hero-large.webp 800w"
-              sizes="(max-width: 1023px) 280px, 420px"
-              alt="Ксения Бодрихина — семейный психолог в Риге"
-              fetchpriority="high"
-              width="400"
-              height="500"
-            >
-
-            <div class="hero-photo-badge">
-              <i class="fas fa-heart" aria-hidden="true"></i>
-              Метод Готтмана
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Переходный блок -->
-    <!-- Доверительные знаки -->
-  <section class="trust-badges trust-modern">
-    <div class="container">
-      <div class="badges-grid">
-
-        <div class="badge-item">
-          <div class="badge-icon">
-            <i class="fas fa-certificate" aria-hidden="true"></i>
-          </div>
-          <p class="badge-text">Семейный психолог и психолог для пар</p>
-        </div>
-
-        <div class="badge-item">
-          <div class="badge-icon">
-            <i class="fas fa-lock" aria-hidden="true"></i>
-          </div>
-          <p class="badge-text">Конфиденциальность</p>
-        </div>
-
-        <div class="badge-item">
-          <div class="badge-icon">
-            <i class="fas fa-calendar-check" aria-hidden="true"></i>
-          </div>
-          <p class="badge-text">Гибкое расписание</p>
-        </div>
-
-        <div class="badge-item">
-          <div class="badge-icon">
-            <i class="fas fa-video" aria-hidden="true"></i>
-          </div>
-          <p class="badge-text">Онлайн или очно</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Почему эта терапия работает -->
-  <section class="why-me why-modern">
-    <div class="container">
-      <div class="why-card">
-
-        <div class="why-content">
-          <span class="section-eyebrow">Почему это работает</span>
-
-          <h2>Как проходит семейная терапия: структура и практические инструменты</h2>
-          <p>Метод Готтмана — это не только обсуждение проблем. Работа строится на безопасном диалоге, понятной структуре и конкретных техниках, которые помогают паре говорить без обвинений, слышать друг друга, выходить из повторяющихся конфликтов и постепенно восстанавливать доверие и близость.</p>
-        
-        </div>
-
-        <ul class="why-list">
-          <li>
-            <i class="fas fa-check" aria-hidden="true"></i>
-            <span>Конкретные техники вместо общих советов</span>
-          </li>
-          <li>
-            <i class="fas fa-check" aria-hidden="true"></i>
-            <span>Чёткая структура работы с парой</span>
-          </li>
-          <li>
-            <i class="fas fa-check" aria-hidden="true"></i>
-            <span>Научно обоснованный метод Готтмана</span>
-          </li>
-          <li>
-            <i class="fas fa-check" aria-hidden="true"></i>
-            <span>Практические упражнения и навыки общения для повседневной жизни</span>
-          </li>
-        </ul>
-
-      </div>
-    </div>
-  </section>
-
-
-
-
-
-
-
+            </button></div></div>
+<div class="bio">Сертифицированный клинический психолог, семейный психолог (психолог для пар) в Риге. Прошла обучение Gottman Method Couples Therapy Level 1 и Level 2, а также Treating Affairs and Trauma. Профессиональная помощь в преодолении кризисов, восстановления доверия после измен и возвращения близости.</div><div class="stats"><div><b>8+</b>лет опыта</div><div><b>1 + 2</b>уровни обучения</div><div><b>90 мин</b>парная консультация</div></div></div></section>
+<!-- Переходный блок -->
+<!-- Доверительные знаки -->
+<section class="trust-badges trust-modern">
+<div class="container">
+<div class="badges-grid">
+<div class="badge-item">
+<div class="badge-icon">
+<svg class="thread-mark mark-pair" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M3 42Q3 36 11 33Q17 31 16 26C6 22 5 6 16 6Q23 6 22 15L25 20L22 21Q22 28 16 26"/><path pathLength="1" stroke="#ba8a46" d="M45 42Q44 35 36 33Q31 32 32 27Q26 29 26 23L24 22L27 17C27 7 39 5 41 16S40 28 45 30"/></g></svg>
+</div>
+<p class="badge-text">Семейный психолог и психолог для пар</p>
+</div>
+<div class="badge-item">
+<div class="badge-icon">
+<svg class="thread-mark mark-lock" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M14 21V15C14 1 34 1 34 15V21M13 21H35Q40 21 40 26V37Q40 42 35 42H13Q8 42 8 37V26Q8 21 13 21Z"/><path pathLength="1" stroke="#ba8a46" d="M24 37V32C18 27 30 25 27 31Q26 32 24 32"/></g></svg>
+</div>
+<p class="badge-text">Конфиденциальность</p>
+</div>
+<div class="badge-item">
+<div class="badge-icon">
+<svg class="thread-mark mark-calendar" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M33 39H11Q6 39 6 34V15Q6 10 11 10H34Q39 10 39 15V22M6 19H39M15 5V14M30 5V14"/><path pathLength="1" stroke="#ba8a46" d="M44 34A10 10 0 1 1 24 34A10 10 0 1 1 44 34M34 28V34L38 36"/></g></svg>
+</div>
+<p class="badge-text">Гибкое расписание</p>
+</div>
+<div class="badge-item">
+<div class="badge-icon">
+<svg class="thread-mark mark-video" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M35 32V13Q35 8 30 8H9Q4 8 4 13V30Q4 35 9 35H20L14 41H26M35 18L44 13V30L35 25"/><path pathLength="1" stroke="#ba8a46" d="M12 27C12 21 25 21 25 27M23 17A4.5 4.5 0 1 1 14 17A4.5 4.5 0 1 1 23 17"/></g></svg>
+</div>
+<p class="badge-text">Онлайн или очно</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Почему эта терапия работает -->
+<section class="why-me why-modern">
+<div class="container">
+<div class="why-card">
+<div class="why-content">
+<span class="section-eyebrow">Почему это работает</span>
+<h2>Как проходит семейная терапия: структура и практические инструменты</h2>
+<p>Метод Готтмана — это не только обсуждение проблем. Работа строится на безопасном диалоге, понятной структуре и конкретных техниках, которые помогают паре говорить без обвинений, слышать друг друга, выходить из повторяющихся конфликтов и постепенно восстанавливать доверие и близость.</p>
+</div>
+<div class="process"><div class="journey"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="duet" aria-hidden="true" focusable="false" viewBox="0 0 530 200" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="duet-c0" transform="translate(-0.00 0)"><defs><path id="duet-p00" d="M-50 150 C32 154 94 58 124 102 C150 141 66 138 88 86 C109 38 183 94 176 135 C170 171 129 131 146 83 C144 51 164 30 191 27 C213 25 231 14 245 24 C252 30 245 36 239 39 C246 44 247 55 252 63 Q258 69 252 75 L265 93 Q267 97 255 98 L256 104 Q258 107 249 108 Q257 111 253 114 C248 120 258 128 247 132 L229 132 Q222 132 215 127 L188 105 Q182 100 181 110 C180 138 178 148 157 151 C126 154 98 154 68 178"/></defs><g class="duet-p00" stroke-dasharray="1025.75 1027.75" stroke-dashoffset="0.00"><use xlink:href="#duet-p00" transform="translate(0 1.3)" stroke="#13091b" stroke-width="6" opacity="0.36"/><use xlink:href="#duet-p00" transform="translate(0 0.4)" stroke="#85491e" stroke-width="4.5" opacity="1"/><use xlink:href="#duet-p00" transform="translate(0 0)" stroke="#e7ac59" stroke-width="3.8" opacity="1"/><use xlink:href="#duet-p00" transform="translate(0 -0.55)" stroke="#fff3c9" stroke-width="2" opacity="0.78"/><use xlink:href="#duet-p00" transform="translate(0 -1)" stroke="#fff3c9" stroke-width="0.7" opacity="1"/></g><mask id="duet-weave0" maskUnits="userSpaceOnUse" x="-100" y="0" width="740" height="200"><use xlink:href="#duet-p00" class="duet-p00" stroke="white" stroke-width="5" stroke-dasharray="1025.75 1027.75" stroke-dashoffset="0.00"/></mask><g mask="url(#duet-weave0)"><use xlink:href="#duet-p00" stroke="#85491e" stroke-width="3.6" stroke-dasharray=".1 4.2" opacity=".32"/><use xlink:href="#duet-p00" stroke="#fff3c9" stroke-width="2" stroke-dasharray=".4 3.9" opacity=".9"/></g><defs><path id="duet-p01" d="M228 77 Q237 81 244 78"/></defs><g class="duet-p01" stroke-dasharray="16.51 18.51" stroke-dashoffset="0.00"><use xlink:href="#duet-p01" transform="translate(0 1.3)" stroke="#13091b" stroke-width="3.7800000000000002" opacity="0.36"/><use xlink:href="#duet-p01" transform="translate(0 0.4)" stroke="#85491e" stroke-width="2.835" opacity="1"/><use xlink:href="#duet-p01" transform="translate(0 0)" stroke="#e7ac59" stroke-width="2.3939999999999997" opacity="1"/><use xlink:href="#duet-p01" transform="translate(0 -0.55)" stroke="#fff3c9" stroke-width="1.26" opacity="0.78"/><use xlink:href="#duet-p01" transform="translate(0 -1)" stroke="#fff3c9" stroke-width="0.44099999999999995" opacity="1"/></g><defs><path id="duet-p02" d="M224 67 Q232 62 245 68"/></defs><g class="duet-p02" stroke-dasharray="21.94 23.94" stroke-dashoffset="0.00"><use xlink:href="#duet-p02" transform="translate(0 1.3)" stroke="#13091b" stroke-width="4.800000000000001" opacity="0.36"/><use xlink:href="#duet-p02" transform="translate(0 0.4)" stroke="#85491e" stroke-width="3.6" opacity="1"/><use xlink:href="#duet-p02" transform="translate(0 0)" stroke="#e7ac59" stroke-width="3.04" opacity="1"/><use xlink:href="#duet-p02" transform="translate(0 -0.55)" stroke="#fff3c9" stroke-width="1.6" opacity="0.78"/><use xlink:href="#duet-p02" transform="translate(0 -1)" stroke="#fff3c9" stroke-width="0.5599999999999999" opacity="1"/></g><defs><path id="duet-p03" d="M239 39 C220 49 185 36 183 80 C174 65 159 80 174 95"/></defs><g class="duet-p03" stroke-dasharray="116.10 118.10" stroke-dashoffset="0.00"><use xlink:href="#duet-p03" transform="translate(0 1.3)" stroke="#13091b" stroke-width="3.7800000000000002" opacity="0.36"/><use xlink:href="#duet-p03" transform="translate(0 0.4)" stroke="#85491e" stroke-width="2.835" opacity="1"/><use xlink:href="#duet-p03" transform="translate(0 0)" stroke="#e7ac59" stroke-width="2.3939999999999997" opacity="1"/><use xlink:href="#duet-p03" transform="translate(0 -0.55)" stroke="#fff3c9" stroke-width="1.26" opacity="0.78"/><use xlink:href="#duet-p03" transform="translate(0 -1)" stroke="#fff3c9" stroke-width="0.44099999999999995" opacity="1"/></g></g><g class="duet-c1" transform="translate(0.00 0)"><defs><path id="duet-p10" d="M580 143 C529 146 490 76 447 100 C408 122 475 144 478 99 C481 49 415 55 410 108 C405 156 454 141 418 112 C392 91 412 32 345 32 C309 32 286 48 283 74 Q283 81 286 84 C286 89 278 97 272 99 Q269 104 281 104 Q283 106 278 110 Q275 113 285 114 Q276 117 282 120 C289 124 279 135 292 136 C304 137 324 117 331 112 C342 105 327 141 350 154 C372 167 429 151 465 178"/></defs><g class="duet-p10" stroke-dasharray="930.64 932.64" stroke-dashoffset="0.00"><use xlink:href="#duet-p10" transform="translate(0 1.3)" stroke="#13091b" stroke-width="6" opacity="0.36"/><use xlink:href="#duet-p10" transform="translate(0 0.4)" stroke="#963d62" stroke-width="4.5" opacity="1"/><use xlink:href="#duet-p10" transform="translate(0 0)" stroke="#e788a7" stroke-width="3.8" opacity="1"/><use xlink:href="#duet-p10" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="2" opacity="0.78"/><use xlink:href="#duet-p10" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.7" opacity="1"/></g><mask id="duet-weave1" maskUnits="userSpaceOnUse" x="-100" y="0" width="740" height="200"><use xlink:href="#duet-p10" class="duet-p10" stroke="white" stroke-width="5" stroke-dasharray="930.64 932.64" stroke-dashoffset="0.00"/></mask><g mask="url(#duet-weave1)"><use xlink:href="#duet-p10" stroke="#963d62" stroke-width="3.6" stroke-dasharray=".1 4.2" opacity=".32"/><use xlink:href="#duet-p10" stroke="#ffe1e7" stroke-width="2" stroke-dasharray=".4 3.9" opacity=".9"/></g><defs><path id="duet-p11" d="M294 87 Q304 94 315 84"/></defs><g class="duet-p11" stroke-dasharray="23.25 25.25" stroke-dashoffset="0.00"><use xlink:href="#duet-p11" transform="translate(0 1.3)" stroke="#13091b" stroke-width="3.7800000000000002" opacity="0.36"/><use xlink:href="#duet-p11" transform="translate(0 0.4)" stroke="#963d62" stroke-width="2.835" opacity="1"/><use xlink:href="#duet-p11" transform="translate(0 0)" stroke="#e788a7" stroke-width="2.3939999999999997" opacity="1"/><use xlink:href="#duet-p11" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="1.26" opacity="0.78"/><use xlink:href="#duet-p11" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.44099999999999995" opacity="1"/></g><defs><path id="duet-p12" d="M293 77 Q306 67 319 77"/></defs><g class="duet-p12" stroke-dasharray="28.37 30.37" stroke-dashoffset="0.00"><use xlink:href="#duet-p12" transform="translate(0 1.3)" stroke="#13091b" stroke-width="2.7600000000000002" opacity="0.36"/><use xlink:href="#duet-p12" transform="translate(0 0.4)" stroke="#963d62" stroke-width="2.0700000000000003" opacity="1"/><use xlink:href="#duet-p12" transform="translate(0 0)" stroke="#e788a7" stroke-width="1.748" opacity="1"/><use xlink:href="#duet-p12" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="0.92" opacity="0.78"/><use xlink:href="#duet-p12" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.322" opacity="1"/></g><defs><path id="duet-p13" d="M306 89 Q313 91 319 88"/></defs><g class="duet-p13" stroke-dasharray="13.36 15.36" stroke-dashoffset="0.00"><use xlink:href="#duet-p13" transform="translate(0 1.3)" stroke="#13091b" stroke-width="2.7600000000000002" opacity="0.36"/><use xlink:href="#duet-p13" transform="translate(0 0.4)" stroke="#963d62" stroke-width="2.0700000000000003" opacity="1"/><use xlink:href="#duet-p13" transform="translate(0 0)" stroke="#e788a7" stroke-width="1.748" opacity="1"/><use xlink:href="#duet-p13" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="0.92" opacity="0.78"/><use xlink:href="#duet-p13" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.322" opacity="1"/></g><defs><path id="duet-p14" d="M291 54 C309 77 351 58 360 99 S395 165 428 149 S465 144 490 158"/></defs><g class="duet-p14" stroke-dasharray="254.81 256.81" stroke-dashoffset="0.00"><use xlink:href="#duet-p14" transform="translate(0 1.3)" stroke="#13091b" stroke-width="3.7800000000000002" opacity="0.36"/><use xlink:href="#duet-p14" transform="translate(0 0.4)" stroke="#963d62" stroke-width="2.835" opacity="1"/><use xlink:href="#duet-p14" transform="translate(0 0)" stroke="#e788a7" stroke-width="2.3939999999999997" opacity="1"/><use xlink:href="#duet-p14" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="1.26" opacity="0.78"/><use xlink:href="#duet-p14" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.44099999999999995" opacity="1"/></g><defs><path id="duet-p15" d="M313 40 C326 63 372 48 383 92 Q392 131 405 130"/></defs><g class="duet-p15" stroke-dasharray="138.55 140.55" stroke-dashoffset="0.00"><use xlink:href="#duet-p15" transform="translate(0 1.3)" stroke="#13091b" stroke-width="3.7800000000000002" opacity="0.36"/><use xlink:href="#duet-p15" transform="translate(0 0.4)" stroke="#963d62" stroke-width="2.835" opacity="1"/><use xlink:href="#duet-p15" transform="translate(0 0)" stroke="#e788a7" stroke-width="2.3939999999999997" opacity="1"/><use xlink:href="#duet-p15" transform="translate(0 -0.55)" stroke="#ffe1e7" stroke-width="1.26" opacity="0.78"/><use xlink:href="#duet-p15" transform="translate(0 -1)" stroke="#ffe1e7" stroke-width="0.44099999999999995" opacity="1"/></g></g><style>@keyframes duet-c0{0%,100%{transform:translateX(-60px)}50%{transform:translateX(0px)}}.duet-c0{animation:duet-c0 12s ease-in-out infinite}@keyframes duet-p00{0%,100%{stroke-dashoffset:718.02px}38.333%,70.833%{stroke-dashoffset:0}}.duet-p00{animation:duet-p00 12s ease-in-out infinite}@keyframes duet-p01{0%,23.333%,100%{stroke-dashoffset:16.51px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p01{animation:duet-p01 12s ease-in-out infinite}@keyframes duet-p02{0%,23.333%,100%{stroke-dashoffset:21.94px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p02{animation:duet-p02 12s ease-in-out infinite}@keyframes duet-p03{0%,23.333%,100%{stroke-dashoffset:116.10px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p03{animation:duet-p03 12s ease-in-out infinite}@keyframes duet-c1{0%,100%{transform:translateX(54px)}50%{transform:translateX(0px)}}.duet-c1{animation:duet-c1 12s ease-in-out infinite}@keyframes duet-p10{0%,100%{stroke-dashoffset:651.45px}38.333%,70.833%{stroke-dashoffset:0}}.duet-p10{animation:duet-p10 12s ease-in-out infinite}@keyframes duet-p11{0%,23.333%,100%{stroke-dashoffset:23.25px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p11{animation:duet-p11 12s ease-in-out infinite}@keyframes duet-p12{0%,23.333%,100%{stroke-dashoffset:28.37px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p12{animation:duet-p12 12s ease-in-out infinite}@keyframes duet-p13{0%,23.333%,100%{stroke-dashoffset:13.36px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p13{animation:duet-p13 12s ease-in-out infinite}@keyframes duet-p14{0%,23.333%,100%{stroke-dashoffset:254.81px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p14{animation:duet-p14 12s ease-in-out infinite}@keyframes duet-p15{0%,23.333%,100%{stroke-dashoffset:138.55px}31.667%,71.667%{stroke-dashoffset:0}}.duet-p15{animation:duet-p15 12s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.journey .duet *{animation:none}}</style></svg>
+<div class="pair-steps" role="group" aria-label="Этапы работы с парой"><span>Непонимание</span><span>Безопасный диалог</span><span>Практика дома</span></div></div><ul class="why-list">
+<li>
+<i aria-hidden="true" class="fas fa-check"></i>
+<span>Конкретные техники вместо общих советов</span>
+</li>
+<li>
+<i aria-hidden="true" class="fas fa-check"></i>
+<span>Чёткая структура работы с парой</span>
+</li>
+<li>
+<i aria-hidden="true" class="fas fa-check"></i>
+<span>Научно обоснованный метод Готтмана</span>
+</li>
+<li>
+<i aria-hidden="true" class="fas fa-check"></i>
+<span>Практические упражнения и навыки общения для повседневной жизни</span>
+</li>
+</ul></div>
+</div>
+</div>
+</section>
 <!-- О психологе -->
 <section aria-labelledby="about-heading" class="about-section" id="about">
 <div class="container">
@@ -912,7 +814,7 @@
 <div>
 <article class="profile-card">
 <header class="profile-header">
-<div aria-hidden="true" class="profile-avatar">КБ</div>
+<img alt="" class="mini" height="92" src="/img/ksenija-hero-medium.webp" width="92"/>
 <div class="profile-info">
 <h3>Ксения Бодрихина</h3>
 <p>Клинический психолог, семейный психолог по методу Готтмана</p>
@@ -920,9 +822,7 @@
 </header>
 <div class="profile-description">
 <p>Я сертифицированный клинический психолог (RSU), семейный психолог и психолог для пар. Прошла обучение парной терапии по методу Готтмана (Level 1 и Level 2), а также дополнительное обучение по работе с последствиями измен. Провожу консультации для пар в Риге и онлайн, помогая восстановить доверие, преодолеть кризисы и наладить конструктивный диалог.</p>
-
 <p>Метод Готтмана базируется на многолетних исследованиях и показывает высокую эффективность в работе с отношениями. Я верю, что каждая семья уникальна и заслуживает индивидуального подхода.</p>
-
 <p>Моя цель — создать для вас безопасное пространство и передать практические инструменты для укрепления семьи.</p>
 </div>
 <footer class="profile-footer">
@@ -930,7 +830,6 @@
 <a href="https://wa.me/37126037277?text=Здравствуйте!%20Я%20хочу%20записаться%20на%20консультацию%20на%20тему%20отношений" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i><span>Записаться в WhatsApp</span></a>
 </footer>
 </article>
-
 </div>
 <!-- НОВАЯ СЕКЦИЯ ДИПЛОМОВ -->
 <section aria-labelledby="diplomas-heading" class="diplomas-section modern-diplomas">
@@ -949,7 +848,14 @@
 <!-- Слайд 1 -->
 <div aria-label="Слайд 1" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Сертификат 2 уровня по методу Готтмана" decoding="async" height="207" loading="lazy" src="img/gotman2.jpg" data-full="img/gotman2.jpg" width="293"/>
+<img alt="Государственный сертификат психолога Ксении Бодрихиной № 1300777" data-full="/img/psychologist-certificate-1300777.webp" decoding="async" height="580" loading="lazy" src="/img/psychologist-certificate-1300777.webp" style="object-fit:contain;object-position:center" width="409"/>
+<div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
+</div>
+<div class="diploma-info"><div class="diploma-caption">Государственный сертификат психолога</div><div class="diploma-subcaption">№ 1300777 · до 10.01.2031</div></div>
+</div>
+<div aria-label="Слайд 2" aria-roledescription="slide" class="diploma-card" role="group">
+<div class="diploma-image-wrapper">
+<img alt="Сертификат 2 уровня по методу Готтмана" data-full="img/gotman2.jpg" decoding="async" height="207" loading="lazy" src="img/gotman2.jpg" width="293"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -958,9 +864,9 @@
 </div>
 </div>
 <!-- Слайд 2 -->
-<div aria-label="Слайд 2" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 3" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Сертификат 1 уровня по методу Готтмана" decoding="async" loading="lazy" src="img/GOTMAN_Level 1_opt.webp" data-full="img orig/GOTMAN_Level 1.webp"/>
+<img alt="Сертификат 1 уровня по методу Готтмана" data-full="img orig/GOTMAN_Level 1.webp" decoding="async" loading="lazy" src="img orig/GOTMAN_Level 1.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -969,9 +875,9 @@
 </div>
 </div>
 <!-- Слайд 3 -->
-<div aria-label="Слайд 3" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 4" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Сертификат The Gottman Institute Treating Affairs and Trauma — работа с изменами и травмами" decoding="async" height="207" loading="lazy" src="img/izmena.jpg" data-full="img orig/izmena.jpg" width="292"/>
+<img alt="Сертификат The Gottman Institute Treating Affairs and Trauma — работа с изменами и травмами" data-full="img orig/izmena.jpg" decoding="async" height="207" loading="lazy" src="img orig/izmena.jpg" width="292"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -980,9 +886,9 @@
 </div>
 </div>
 <!-- Слайд 4 -->
-<div aria-label="Слайд 4" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 5" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Диплом от RSU" decoding="async" loading="lazy" src="img/diplom_opt.webp" data-full="img orig/diplom.webp"/>
+<img alt="Диплом от RSU" data-full="img orig/diplom.webp" decoding="async" loading="lazy" src="img/diplom_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -991,9 +897,9 @@
 </div>
 </div>
 <!-- Слайд 5 -->
-<div aria-label="Слайд 5" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 6" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Семейные расстановки" decoding="async" loading="lazy" src="img/semejnnyj rastanow_opt.webp" data-full="img orig/semejnnyj rastanow.webp"/>
+<img alt="Семейные расстановки" data-full="img orig/semejnnyj rastanow.webp" decoding="async" loading="lazy" src="img/semejnnyj rastanow_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -1002,9 +908,9 @@
 </div>
 </div>
 <!-- Слайд 6 -->
-<div aria-label="Слайд 6" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 7" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Сертификат коучинга" decoding="async" loading="lazy" src="img/couch profesional level_opt.webp" data-full="img/couch profesional level_opt.webp"/>
+<img alt="Сертификат коучинга" data-full="img/couch profesional level_opt.webp" decoding="async" loading="lazy" src="img/couch profesional level_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -1013,9 +919,9 @@
 </div>
 </div>
 <!-- Слайд 7 -->
-<div aria-label="Слайд 7" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 8" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Профессиональный коуч" decoding="async" loading="lazy" src="img/Profi couch_opt.webp" data-full="img orig/Profi couch.webp"/>
+<img alt="Профессиональный коуч" data-full="img orig/Profi couch.webp" decoding="async" loading="lazy" src="img/Profi couch_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -1024,9 +930,9 @@
 </div>
 </div>
 <!-- Слайд 8 -->
-<div aria-label="Слайд 8" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 9" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="НЛП Практик" decoding="async" loading="lazy" src="img/NLP_opt.webp" data-full="img orig/NLP.webp"/>
+<img alt="НЛП Практик" data-full="img orig/NLP.webp" decoding="async" loading="lazy" src="img/NLP_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -1035,9 +941,9 @@
 </div>
 </div>
 <!-- Слайд 9 -->
-<div aria-label="Слайд 9" aria-roledescription="slide" class="diploma-card" role="group">
+<div aria-label="Слайд 10" aria-roledescription="slide" class="diploma-card" role="group">
 <div class="diploma-image-wrapper">
-<img alt="Работа с внутренними частями" decoding="async" loading="lazy" src="img/wnutr hastej_opt.webp" data-full="img orig/wnutr hastej.webp"/>
+<img alt="Работа с внутренними частями" data-full="img orig/wnutr hastej.webp" decoding="async" loading="lazy" src="img/wnutr hastej_opt.webp"/>
 <div class="diploma-overlay"><i class="fas fa-search-plus"></i></div>
 </div>
 <div class="diploma-info">
@@ -1060,13 +966,13 @@
 </div>
 </div>
 </div>
-
 <section aria-labelledby="education-heading" class="education-section">
 <h4 id="education-heading">Образование и сертификаты</h4>
 <ul class="education-list">
-<li class="education-item"><i aria-hidden="true" class="fas fa-graduation-cap"></i><div><h5>RSU</h5><p>Клинический психолог</p></div></li>
-<li class="education-item"><i aria-hidden="true" class="fas fa-award"></i><div><h5>Метод Готтмана</h5><p>Семейный психолог, прошедшая обучение парной терапии по методу Готтмана (Level 1 и Level 2)</p></div></li>
-<li class="education-item"><i aria-hidden="true" class="fas fa-certificate"></i><div><h5>Работа после измены</h5><p>Программа Treating Affairs and Trauma. <a href="/kvalifikaciya-gottman.html">Квалификация и сертификаты</a>.</p></div></li>
+<li class="education-item"><svg class="thread-mark mark-cert" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M22 39H9V5H37V22M16 14H30M16 21H24"/><path pathLength="1" stroke="#ba8a46" d="M40 30A7.5 7.5 0 1 1 25 30A7.5 7.5 0 1 1 40 30M28 36L26 44L32 41L39 44L37 36"/></g></svg><div><h5>Государственный сертификат психолога</h5><p>Сертификат № 1300777 · действителен до 10.01.2031. <a href="/kvalifikaciya-gottman#psychologist-certificate">Посмотреть государственный сертификат</a>.</p></div></li>
+<li class="education-item"><svg class="thread-mark mark-rsu" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M3 17L24 7L45 17L24 27ZM11 21V33Q24 42 37 33V21"/><path pathLength="1" stroke="#ba8a46" d="M24 17L42 23V34L40 39H44L42 34"/></g></svg><div><h5>RSU</h5><p>Клинический психолог</p></div></li>
+<li class="education-item"><svg class="thread-mark mark-method" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M4 22L24 5L44 22M10 18V42H38V18M10 33H38M10 25H38"/><path pathLength="1" stroke="#ba8a46" d="M17 25V33M29 33V42M23 17L25 17"/></g></svg><div><h5>Метод Готтмана</h5><p>Семейный психолог, прошедшая обучение парной терапии по методу Готтмана (Level 1 и Level 2)</p></div></li>
+<li class="education-item"><svg class="thread-mark mark-heart" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 48 48"><g stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><path pathLength="1" stroke="#8d3453" d="M21 11C10 -1 -4 17 11 30L23 41M27 11C38 -1 52 17 37 30L26 40"/><path pathLength="1" stroke="#ba8a46" d="M24 10L21 18L27 25L23 33M19 16L26 19M21 26L29 23M20 30L27 32"/></g></svg><div><h5>Работа после измены</h5><p>Программа Treating Affairs and Trauma. <a href="/kvalifikaciya-gottman">Квалификация и сертификаты</a>.</p></div></li>
 </ul>
 </section>
 </div>
@@ -1075,7 +981,7 @@
 <section class="gottman-section" id="gottman">
 <div class="container">
 <div class="section-title"><h2>Метод Готтмана — простым языком</h2><div class="divider"></div><p>Это структурированный подход к парной терапии: сначала понять динамику пары, затем дать инструменты для конфликтов, близости и восстановления доверия.</p></div>
-<div class="gottman-grid">
+<div class="model"><div class="architecture"><div class="roof"></div><div class="floors"><button aria-pressed="true" data-note="Как много вы знаете о том, что сейчас волнует партнёра? Спросите за ужином, какой момент дня ему запомнился." style="--i:0;--tone:#ca8297" type="button">Карты любви</button><button aria-pressed="false" data-note="Вместо общего «спасибо» назовите конкретный поступок и скажите, почему он важен для вас." style="--i:1;--tone:#e39e96" type="button">Нежность и восхищение</button><button aria-pressed="false" data-note="Когда партнёр зовёт посмотреть в окно, отложите телефон и посмотрите вместе. Так вы откликаетесь на приглашение к контакту." style="--i:2;--tone:#dfb77f" type="button">Поворот друг к другу</button><button aria-pressed="false" data-note="Прежде чем решить, что вас игнорируют, уточните, что случилось. За молчанием может стоять усталость." style="--i:3;--tone:#95b6a8" type="button">Позитивный взгляд</button><button aria-pressed="false" data-note="Если разговор накалился, договоритесь о паузе и о времени, когда вернётесь к теме." style="--i:4;--tone:#8eacc3" type="button">Управление конфликтами</button><button aria-pressed="false" data-note="Узнайте, что стоит за мечтой партнёра. Обсудите, какой первый шаг вы можете поддержать." style="--i:5;--tone:#a494c7" type="button">Поддержка мечты</button><button aria-pressed="false" data-note="Какая семейная традиция важна для вас обоих? Обсудите, что она значит для каждого из вас." style="--i:6;--tone:#bf89ad" type="button">Общий смысл</button><button aria-pressed="false" data-note="Когда я принимаю решение, учитываю ли я, как оно повлияет на тебя? Такое внимание укрепляет доверие на каждом этаже." style="--i:7;--tone:#dcc7a5" type="button">Доверие</button><button aria-pressed="false" data-note="Как мы показываем друг другу, что выбираем эти отношения и готовы вкладывать в них время и силы?" style="--i:8;--tone:#dcc7a5" type="button">Приверженность</button></div></div><div class="explain"><small>Sound Relationship House</small><h3>Дом крепких отношений</h3><p>Семь этажей опираются на две стены — доверие и приверженность. Выберите этаж или стену, чтобы увидеть пример.</p><div aria-live="polite"><strong>Карты любви</strong><p>Как много вы знаете о том, что сейчас волнует партнёра? Спросите за ужином, какой момент дня ему запомнился.</p></div><a href="https://www.gottman.com/blog/what-is-the-sound-relationship-house/" rel="noopener" target="_blank">The Gottman Institute ↗</a></div></div><details class="more"><summary>Как проходит работа с парой</summary><div class="gottman-grid">
 <div class="gottman-content animate-fade-in">
 <div class="benefits-list">
 <div class="benefit-item service-card">
@@ -1126,7 +1032,7 @@
 </div>
 </div>
 </div>
-</div>
+</div></details>
 <div class="check-action">
 <button class="btn btn-outline js-start-test-btn">
 <i aria-hidden="true" class="fas fa-clipboard-list"></i> Пройти тест отношений
@@ -1144,38 +1050,39 @@
 </div>
 <div class="problems-grid">
 <!-- Карточка 1 -->
-<div class="problem-card">
-<div class="problem-icon"><i class="fas fa-comments"></i></div>
+<div class="issue">
+<div aria-hidden="true" class="glass g0"></div>
 <h3 class="problem-title">Конфликты и недопонимание</h3>
 <p class="problem-description">Ссоры стали обыденностью, а разговоры часто заканчиваются обидами и молчанием. Кажется, что вы говорите на разных языках.</p>
 </div>
 <!-- Карточка 2 (Акцент на измену) -->
-<div class="problem-card" style="border-top: 4px solid #e11d48; box-shadow: 0 10px 25px rgba(225,29,72,0.15);">
-<div class="problem-icon" style="background: linear-gradient(135deg, #e11d48, #be123c);"><i class="fas fa-heart-broken" style="color: white;"></i></div>
+<div class="issue">
+<div aria-hidden="true" class="glass g1"></div>
 <h3 class="problem-title">Измена и потеря доверия</h3>
 <p class="problem-description">Вы столкнулись с болью предательства, мир рухнул, и вы не знаете, как жить дальше. Помощь в том, чтобы понять, можно ли простить и как заново отстроить разрушенное доверие.</p>
+<p style="margin:12px 0 0"><a href="/posle-izmeny-online/" style="font-weight:700;color:#9d466f;text-decoration:underline;text-underline-offset:4px">Как проходит консультация после измены →</a></p>
 </div>
 <!-- Карточка 3 -->
-<div class="problem-card">
-<div class="problem-icon"><i class="fas fa-sync-alt"></i></div>
+<div class="issue">
+<div aria-hidden="true" class="glass g2"></div>
 <h3 class="problem-title">"День сурка" в отношениях</h3>
 <p class="problem-description">Отношения зашли в тупик, вы ходите по кругу одних и тех же проблем без видимого решения и развития.</p>
 </div>
 <!-- Карточка 4 -->
-<div class="problem-card">
-<div class="problem-icon"><i class="fas fa-life-ring"></i></div>
+<div class="issue">
+<div aria-hidden="true" class="glass g3"></div>
 <h3 class="problem-title">Кризисные моменты</h3>
 <p class="problem-description">Рождение ребенка, финансовые трудности, переезд или другие жизненные перемены стали серьезным испытанием для вашей пары.</p>
 </div>
 <!-- Карточка 5 -->
-<div class="problem-card">
-<div class="problem-icon"><i class="fas fa-search-plus"></i></div>
-<h3 class="problem-title">Диагностика и профилактика</h3>
+<div class="issue">
+<div aria-hidden="true" class="glass g4"></div>
+<small>Эмоциональная дистанция</small><h3 class="problem-title">Диагностика и профилактика</h3>
 <p class="problem-description">Вы хотите глубже понять сильные и слабые стороны ваших отношений, чтобы укрепить их и предотвратить будущие кризисы.</p>
 </div>
 <!-- Карточка 6 -->
-<div class="problem-card">
-<div class="problem-icon"><i class="fas fa-bullseye"></i></div>
+<div class="issue">
+<div aria-hidden="true" class="glass g5"></div>
 <h3 class="problem-title">Построение общего будущего</h3>
 <p class="problem-description">Вам сложно договориться о совместных целях и ценностях, что мешает двигаться вперед как единая команда.</p>
 </div>
@@ -1185,14 +1092,14 @@
 <!-- Специальный блок: Измены и доверие -->
 <section aria-labelledby="infidelity-heading" class="infidelity-banner">
 <div class="container">
-<div class="infidelity-content">
-<div class="infidelity-icon"><i class="fas fa-hand-holding-heart"></i></div>
+<div aria-hidden="true" class="repair"><div class="glass g1"></div><div class="glass g1"></div></div><div class="infidelity-content">
 <h2 id="infidelity-heading">Можно ли спасти отношения после измены?</h2>
 <p>Измена - тяжелейшая травма привязанности, но <strong>это не обязательно конец</strong>. В методе Готтмана есть научно доказанный алгоритм восстановления после предательства: <em>Искупление (Atone)</em>, <em>Настройка (Attune)</em> и <em>Привязанность (Attach)</em>.</p>
 <p>Если вы оба готовы работать над сохранением семьи, я создам для вас безопасное пространство, чтобы пережить боль, честно разобрать причины произошедшего и шаг за шагом выстроить ваш <strong>«Брак 2.0»</strong>, с абсолютно новым, более глубоким уровнем доверия.</p>
 <a class="btn btn-primary btn-infidelity" href="https://wa.me/37126037277?text=Здравствуйте!%20Хотим%20обратиться%20по%20поводу%20восстановления%20отношений%20после%20потери%20доверия/измены" rel="noopener" target="_blank">
 <i class="fab fa-whatsapp"></i> Начать восстановление доверия
       </a>
+<p style="margin:17px 0 0"><a href="/posle-izmeny-online/" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px">Что будет на первой встрече и как понять, подходит ли вам психолог →</a></p>
 </div>
 </div>
 </section>
@@ -1206,15 +1113,15 @@
 </div>
 <div class="services-grid services-grid-3">
 <!-- Карточка 1: Парная терапия (Онлайн) - Рекомендуемый -->
-<div class="service-card recommended">
+<div class="format">
 <div class="service-badge">Рекомендую</div>
-<div class="service-header">
-<div class="service-icon rose-icon"><i class="fas fa-laptop-medical icon"></i></div>
+<header class="service-header">
+<div aria-hidden="true" class="glass g6"></div>
 <div>
 <h3>Парная терапия (Онлайн)</h3>
 <div class="service-price">€90 <span>/ 90 мин</span></div>
 </div>
-</div>
+</header>
 <div class="service-body">
 <h4>Что входит в консультацию:</h4>
 <ul class="service-features">
@@ -1234,16 +1141,16 @@
         </a>
 </div>
 <!-- Карточка 2: Парная терапия (Очно) -->
-<div class="service-card">
+<div class="format">
 <div class="service-badge"> Ограничено</div>
-<div class="service-header">
-<div class="service-icon rose-icon"><i class="fas fa-laptop-medical icon"></i></div>
+<header class="service-header">
+<div aria-hidden="true" class="glass g7"></div>
 <div>
 <h3>Парная терапия (Очно)</h3>
 <div class="service-price">€100 <span>/ 90 мин</span></div>
 <p class="text-red-600"> В данный момент доступна только по предварительной записи. </p>
 </div>
-</div>
+</header>
 <div class="service-body">
 <h4>Что входит в консультацию:</h4>
 <ul class="service-features">
@@ -1266,14 +1173,14 @@
         </a>
 </div>
 <!-- Карточка 3: Индивидуальная консультация -->
-<div class="service-card">
-<div class="service-header">
-<div class="service-icon indigo-icon"><i class="fas fa-user icon"></i></div>
+<div class="format">
+<header class="service-header">
+<div aria-hidden="true" class="glass g8"></div>
 <div>
 <h3>Индивидуальная консультация on-line</h3>
 <div class="service-price">€50 <span>/ 60 мин</span></div>
 </div>
-</div>
+</header>
 <div class="service-body">
 <h4>Что входит в консультацию:</h4>
 <ul class="service-features">
@@ -1295,86 +1202,76 @@
 </div>
 </section>
 <!-- Социальная инициатива для молодых пар -->
-<section class="young-couples-section" aria-labelledby="young-couples-heading">
-  <div class="container">
-    <div class="young-couples-card">
-
-      <div class="young-couples-icon">
-        <i class="fas fa-heart" aria-hidden="true"></i>
-      </div>
-
-      <div class="young-couples-content">
-
-        <span class="section-eyebrow">Социальная инициатива</span>
-
-        <h2 id="young-couples-heading">
+<section aria-labelledby="young-couples-heading" class="young-couples-section">
+<div class="container">
+<div class="young-couples-card">
+<div class="young-couples-icon">
+<i aria-hidden="true" class="fas fa-heart"></i>
+</div>
+<div class="young-couples-content">
+<span class="section-eyebrow">Социальная инициатива</span>
+<h2 id="young-couples-heading">
           Первые годы вместе — особенно важны
         </h2>
 
-        <p class="young-couples-lead">
+
+<div class="young-couples-price">
+<span class="old-price">€100</span>
+<span class="new-price">€80</span>
+<span class="price-description">/ 90 минут</span>
+</div>
+
+
+<a class="young-couples-button" href="https://wa.me/37126037277?text=Здравствуйте!%20Мы%20хотим%20узнать%20о%20льготной%20стоимости%20консультации%20для%20молодых%20пар" rel="noopener" target="_blank">
+<i aria-hidden="true" class="fab fa-whatsapp"></i>
+          Узнать об условиях
+        </a>
+<div class="initiative-copy"><p class="young-couples-lead">
           Я хочу, чтобы у молодых пар была возможность обратиться
           за профессиональной помощью ещё до того, как небольшие трудности
           превратятся в серьёзный кризис.
-        </p>
-
-        <p>
+        </p><p>
           Поэтому для пар, где <strong>обоим партнёрам ещё не исполнилось 24 лет</strong>,
           действует специальная стоимость парной консультации:
-        </p>
-
-        <div class="young-couples-price">
-          <span class="old-price">€100</span>
-          <span class="new-price">€80</span>
-          <span class="price-description">/ 90 минут</span>
-        </div>
-
-        <p class="young-couples-text">
+        </p><p class="young-couples-text">
           Это не «упрощённая» консультация и не отдельный формат терапии.
           Вы получаете ту же профессиональную работу с парой,
           диагностику отношений и практические инструменты по методу Готтмана.
-        </p>
-
-        <div class="young-couples-note">
-          <i class="fas fa-seedling" aria-hidden="true"></i>
-          <span>
-            <strong>Иногда гораздо легче сохранить близость,</strong>
+        </p><div class="young-couples-note">
+<i aria-hidden="true" class="fas fa-seedling"></i>
+<span>
+<strong>Иногда гораздо легче сохранить близость,</strong>
             чем потом восстанавливать отношения, которые уже успели сильно разрушиться.
           </span>
-        </div>
-
-        <a
-          class="young-couples-button"
-          href="https://wa.me/37126037277?text=Здравствуйте!%20Мы%20хотим%20узнать%20о%20льготной%20стоимости%20консультации%20для%20молодых%20пар"
-          rel="noopener"
-          target="_blank"
-        >
-          <i class="fab fa-whatsapp" aria-hidden="true"></i>
-          Узнать об условиях
-        </a>
-
-      
-
-      </div>
-    </div>
-  </div>
+</div></div></div>
+</div>
+</div>
 </section>
-<section class="outcomes-section" id="how-therapy-helps" aria-labelledby="outcomes-title"><div class="outcomes-shell">
+<section aria-labelledby="outcomes-title" class="outcomes-section" id="how-therapy-helps"><div class="outcomes-shell">
 <span class="outcomes-eyebrow">Помощь парам в Риге и онлайн</span><h2 id="outcomes-title">Помочь отношениям — не значит любой ценой сохранить пару</h2>
 <p class="outcomes-intro">Я помогаю разобраться в повторяющихся конфликтах, лучше понимать чувства и потребности друг друга и освоить инструменты метода Готтмана: мягкое начало разговора, внимательное слушание, способы восстанавливать контакт и обсуждать границы. Эти навыки остаются с вами и за пределами консультаций.</p>
-<div class="outcomes-grid"><article class="outcomes-card"><span class="outcomes-card-icon" aria-hidden="true">♥</span><h3>Если вы хотите быть вместе</h3><p>Работаем с конфликтами, восстановлением доверия и более бережным общением в повседневной жизни.</p></article>
-<article class="outcomes-card"><span class="outcomes-card-icon" aria-hidden="true">✧</span><h3>Если вы сомневаетесь</h3><p>Помогаю прояснить чувства, потребности и желания каждого — без давления и поиска виноватого.</p></article>
-<article class="outcomes-card"><span class="outcomes-card-icon" aria-hidden="true">🤝</span><h3>Если вы решили расстаться</h3><p>Освоенные навыки общения помогают обсуждать границы и договорённости более уважительно, особенно если вас связывают дети.</p></article></div>
-<div class="outcomes-bottom"><a class="outcomes-link" href="/articles/esli-para-reshaet-rasstatsya.html">Как психолог помогает при расставании →</a><span class="outcomes-note">Задача психолога — помочь понять ситуацию и найти инструменты, а не решить за вас, оставаться ли вместе.</span></div>
+<div class="outcomes-grid"><article class="outcomes-card"><svg aria-hidden="true" class="roads" viewbox="0 0 200 110"><path d="M64 108C10 52 151 66 86 5"></path><path d="M136 108C188 50 42 60 105 5"></path></svg><h3>Если вы хотите быть вместе</h3><p>Работаем с конфликтами, восстановлением доверия и более бережным общением в повседневной жизни.</p></article>
+<article class="outcomes-card"><svg aria-hidden="true" class="roads" viewbox="0 0 200 110"><path d="M64 108C10 52 151 66 57 5"></path><path d="M136 108C188 50 42 60 135 5"></path></svg><h3>Если вы сомневаетесь</h3><p>Помогаю прояснить чувства, потребности и желания каждого — без давления и поиска виноватого.</p></article>
+<article class="outcomes-card"><svg aria-hidden="true" class="roads" viewbox="0 0 200 110"><path d="M64 108C10 52 151 66 32 5"></path><path d="M136 108C188 50 42 60 168 5"></path></svg><h3>Если вы решили расстаться</h3><p>Освоенные навыки общения помогают обсуждать границы и договорённости более уважительно, особенно если вас связывают дети.</p></article></div>
+<div class="outcomes-bottom"><a class="outcomes-link" href="/articles/esli-para-reshaet-rasstatsya">Как психолог помогает при расставании →</a><span class="outcomes-note">Задача психолога — помочь понять ситуацию и найти инструменты, а не решить за вас, оставаться ли вместе.</span></div>
 </div></section>
 <!-- Истории успеха -->
-<section aria-labelledby="testimonials-heading" class="testimonials-section section-padding" id="testimonials">
-<div class="container">
-<div class="text-center section-title">
-<h2 id="testimonials-heading">Истории успеха</h2>
-<div aria-hidden="true" class="title-divider"></div>
-<p class="section-subtitle">Слова реальных людей после работы с парным психологом</p>
-</div>
-<div class="testimonials-grid">
+<section aria-labelledby="google-reviews-heading" class="greview" id="google-reviews">
+<div class="greview-inner">
+<div class="greview-content">
+<p class="greview-eyebrow">Отзывы клиентов</p>
+<h2 id="google-reviews-heading">Доверие начинается с открытости</h2>
+<p class="greview-copy">Отзывы о консультациях на сайте и в Google</p>
+<div class="greview-actions">
+<a href="https://search.google.com/local/writereview?placeid=ChIJJbg0yavP7kYRnb1nC95flvY" rel="noopener noreferrer" target="_blank">Оставить отзыв в Google <span aria-hidden="true"> ↗</span></a>
+</div></div>
+<div class="greview-visual">
+<img alt="" class="greview-art" decoding="async" height="780" loading="eager" src="/img/google-reviews-dialogue.webp" width="1040"/>
+<span class="greview-google"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.7-4.1 6.1v5.1h6.6c3.9-3.6 6.1-8.8 6.1-14.9Z" fill="#4285F4"></path><path d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.2 1.9-6.9 1.9-5.3 0-9.9-3.6-11.5-8.5H5.7v5.3C9.1 39.4 16 44 24 44Z" fill="#34A853"></path><path d="M12.5 27.4a12 12 0 0 1 0-6.8v-5.3H5.7a20 20 0 0 0 0 17.4l6.8-5.3Z" fill="#FBBC05"></path><path d="M24 12.1c3 0 5.7 1 7.8 3.1l5.8-5.8A19.2 19.2 0 0 0 24 4C16 4 9.1 8.6 5.7 15.3l6.8 5.3c1.6-4.9 6.2-8.5 11.5-8.5Z" fill="#EA4335"></path></svg><span>Отзывы в Google</span></span>
+</div></div>
+<div aria-labelledby="testimonials-heading" class="greview-reviews" id="testimonials">
+<h3 class="greview-reviews-heading" id="testimonials-heading">Слова реальных людей после работы с парным психологом</h3>
+<div class="greview-reviews-grid">
 <figure class="testimonial-card">
 <blockquote class="testimonial-text">«Когда я впервые пришла на приём, мы с мужем уже не разговаривали больше часа. Всего за шесть сессий Ксения помогла нам вернуть доверие: мы научились здоровым границам и внимательно слушать друг друга. Теперь мы смеёмся по утрам вместе!»</blockquote>
 <figcaption class="testimonial-author">
@@ -1402,21 +1299,19 @@
 <div class="author-info">
 <p class="author-name">Елена, 31 год</p>
 <p>3 недели назад • 8 сессий</p>
-
 </div>
 </figcaption>
-</figure>
-</div>
-<div class="text-center">
-<a class="feedback-btn" href="https://wa.me/37126037277?text=%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%BE%D1%82%D0%B7%D1%8B%D0%B2">
-        Оставить отзыв
-      </a>
-</div>
+</figure><article class="testimonial-card greview-google-card">
+<p class="greview-review-text">После нескольких консультаций появилась надежда на улучшение семейных отношений</p>
+<a class="greview-review-source" href="https://www.google.com/maps/search/?api=1&amp;query=Ksenija+Bodrihina+Riga&amp;query_place_id=ChIJJbg0yavP7kYRnb1nC95flvY" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.7-4.1 6.1v5.1h6.6c3.9-3.6 6.1-8.8 6.1-14.9Z" fill="#4285F4"></path><path d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.2 1.9-6.9 1.9-5.3 0-9.9-3.6-11.5-8.5H5.7v5.3C9.1 39.4 16 44 24 44Z" fill="#34A853"></path><path d="M12.5 27.4a12 12 0 0 1 0-6.8v-5.3H5.7a20 20 0 0 0 0 17.4l6.8-5.3Z" fill="#FBBC05"></path><path d="M24 12.1c3 0 5.7 1 7.8 3.1l5.8-5.8A19.2 19.2 0 0 0 24 4C16 4 9.1 8.6 5.7 15.3l6.8 5.3c1.6-4.9 6.2-8.5 11.5-8.5Z" fill="#EA4335"></path></svg><span>Google · краткое содержание отзыва</span></a>
+</article><article class="testimonial-card greview-google-card">
+<p class="greview-review-text">Отмечены снижение страха перед конфликтами и рост доверия в отношениях</p>
+<a class="greview-review-source" href="https://www.google.com/maps/search/?api=1&amp;query=Ksenija+Bodrihina+Riga&amp;query_place_id=ChIJJbg0yavP7kYRnb1nC95flvY" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" viewbox="0 0 48 48"><path d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.7-4.1 6.1v5.1h6.6c3.9-3.6 6.1-8.8 6.1-14.9Z" fill="#4285F4"></path><path d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4.2 1.9-6.9 1.9-5.3 0-9.9-3.6-11.5-8.5H5.7v5.3C9.1 39.4 16 44 24 44Z" fill="#34A853"></path><path d="M12.5 27.4a12 12 0 0 1 0-6.8v-5.3H5.7a20 20 0 0 0 0 17.4l6.8-5.3Z" fill="#FBBC05"></path><path d="M24 12.1c3 0 5.7 1 7.8 3.1l5.8-5.8A19.2 19.2 0 0 0 24 4C16 4 9.1 8.6 5.7 15.3l6.8 5.3c1.6-4.9 6.2-8.5 11.5-8.5Z" fill="#EA4335"></path></svg><span>Google · краткое содержание отзыва</span></a>
+</article></div>
 </div>
 </section>
 <!-- CTA Section -->
 <!-- Redundant CTA and contact form removed; full contact details are retained in the footer. -->
-
 <!-- FAQ -->
 <section aria-labelledby="faq-heading" class="section faq-section" id="faq">
 <div class="container">
@@ -1424,8 +1319,13 @@
 <h2 id="faq-heading">Ваши вопросы — мои ответы</h2>
 <div class="divider"></div>
 <p>Отвечаю на то, что чаще всего спрашивают на первой консультации</p>
-</div>
-<div class="faq-container"><div class="faq-card"><button aria-controls="faq-a-choice" aria-expanded="false" class="faq-question" id="faq-q-choice"><span>А если мы решим расстаться — консультация всё равно полезна?</span><i class="fas fa-chevron-down faq-icon"></i></button><div aria-labelledby="faq-q-choice" class="faq-answer" id="faq-a-choice" role="region"><p>Да. Консультации помогают лучше понимать свои чувства и границы, освоить навыки уважительного общения и сделать более осознанный выбор. Сохранение пары любой ценой не является целью. <a href="/articles/esli-para-reshaet-rasstatsya.html">Подробнее о поддержке при расставании</a>.</p></div></div><div class="faq-card faq-highlight"><button aria-controls="faq-a0" aria-expanded="false" class="faq-question" id="faq-q0"><span>Чем вы отличаетесь от обычного семейного психолога?</span><i class="fas fa-chevron-down faq-icon"></i></button><div aria-labelledby="faq-q0" class="faq-answer" id="faq-a0" role="region"><p>Я работаю структурно по методу Готтмана: сначала мы видим повторяющийся сценарий пары, затем подбираем конкретные инструменты для конфликтов, близости и доверия. Это не просто разговор “кто прав”, а карта того, что происходит между вами.</p></div></div>
+<div class="faq-cta">
+<a class="btn" href="https://wa.me/37126037277?text=Здравствуйте!%20У%20меня%20есть%20вопрос" rel="noopener" target="_blank">
+<i class="fab fa-whatsapp"></i> Задать вопрос в WhatsApp
+      </a>
+<p>Отвечу лично в течение 24 часов</p>
+</div></div>
+<div class="faq-container"><div class="faq-card"><button aria-controls="faq-a-choice" aria-expanded="false" class="faq-question" id="faq-q-choice"><span>А если мы решим расстаться — консультация всё равно полезна?</span><i class="fas fa-chevron-down faq-icon"></i></button><div aria-labelledby="faq-q-choice" class="faq-answer" id="faq-a-choice" role="region"><p>Да. Консультации помогают лучше понимать свои чувства и границы, освоить навыки уважительного общения и сделать более осознанный выбор. Сохранение пары любой ценой не является целью. <a href="/articles/esli-para-reshaet-rasstatsya">Подробнее о поддержке при расставании</a>.</p></div></div><div class="faq-card faq-highlight"><button aria-controls="faq-a0" aria-expanded="false" class="faq-question" id="faq-q0"><span>Чем вы отличаетесь от обычного семейного психолога?</span><i class="fas fa-chevron-down faq-icon"></i></button><div aria-labelledby="faq-q0" class="faq-answer" id="faq-a0" role="region"><p>Я работаю структурно по методу Готтмана: сначала мы видим повторяющийся сценарий пары, затем подбираем конкретные инструменты для конфликтов, близости и доверия. Это не просто разговор “кто прав”, а карта того, что происходит между вами.</p></div></div>
 <!-- 1 -->
 <div class="faq-card">
 <button aria-controls="faq-a1" aria-expanded="false" class="faq-question" id="faq-q1">
@@ -1563,48 +1463,42 @@
 </div>
 </div>
 </div>
-<div class="faq-cta">
-<a class="btn" href="https://wa.me/37126037277?text=Здравствуйте!%20У%20меня%20есть%20вопрос" rel="noopener" target="_blank">
-<i class="fab fa-whatsapp"></i> Задать вопрос в WhatsApp
-      </a>
-<p>Отвечу лично в течение 24 часов</p>
-</div>
 </div>
 </section>
 <!-- Карта -->
 <div class="map-container">
-<iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Kri%C5%A1j%C4%81%C5%86a+Barona+iela+63%2C+R%C4%ABga%2C+LV-1001&output=embed" title="Карта с местоположением кабинета психолога в Риге на Krišjāņa Barona iela 63">
+<iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Kri%C5%A1j%C4%81%C5%86a+Barona+iela+63%2C+R%C4%ABga%2C+LV-1001&amp;output=embed" title="Карта с местоположением кабинета психолога в Риге на Krišjāņa Barona iela 63">
 </iframe>
 </div>
 <!-- Статьи -->
 <section class="articles-section" id="articles">
-  <div class="love-insight-root">
-    <div class="section-header">
-      <h2><i aria-hidden="true" class="fas fa-book-open"></i> Полезные статьи</h2>
-      <p>Глубокие материалы о любви, семейной терапии и методе Готтмана</p>
-    </div>
-    <div class="container articles-preview-grid" id="articles-list" aria-live="polite">
-      <!-- Карточки статей автоматически создаются из articles-data.js -->
-    </div>
-    <div style="text-align: center; margin-top: 20px;">
-      <a class="read-more-btn" href="articles.html" style="width: auto; padding: 14px 30px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
-        <i aria-hidden="true" class="fas fa-book-open"></i> Все статьи
+<div class="love-insight-root">
+<div class="section-header">
+<h2> Полезные статьи</h2>
+<p>Глубокие материалы о любви, семейной терапии и методе Готтмана</p>
+</div>
+<div aria-live="polite" class="container articles-preview-grid" id="articles-list">
+<!-- Карточки статей автоматически создаются из articles-data.js -->
+</div>
+<div style="text-align: center; margin-top: 20px;">
+<a class="read-more-btn" href="/articles" style="width: auto; padding: 14px 30px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none;">
+<i aria-hidden="true" class="fas fa-book-open"></i> Все статьи
       </a>
-    </div>
-  </div>
+</div>
+</div>
 </section>
 </main>
 <!-- Подвал -->
-<section class="premium-footer-invite" aria-label="Записаться в WhatsApp">
-<p class="premium-invite-kicker"><i class="fas fa-heart" aria-hidden="true"></i> Первый шаг к диалогу</p>
+<section aria-label="Записаться в WhatsApp" class="premium-footer-invite">
+<p class="premium-invite-kicker"><i aria-hidden="true" class="fas fa-heart"></i> Первый шаг к диалогу</p>
 <h2>Начать можно с разговора</h2><p>На первой консультации вы сможете обсудить свою ситуацию и понять, какой формат поддержки подходит вашей паре.</p>
-<a class="premium-invite-button" href="https://wa.me/37126037277?text=Здравствуйте!%20Хочу%20записаться%20на%20консультацию" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp" aria-hidden="true"></i>Записаться в WhatsApp</a>
+<a class="premium-invite-button" href="https://wa.me/37126037277?text=Здравствуйте!%20Хочу%20записаться%20на%20консультацию" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i>Записаться в WhatsApp</a>
 </section>
 <footer class="footer premium-site-footer">
 <div class="container">
 <div class="footer-grid">
 <div class="footer-card premium-about">
-<div class="footer-logo"><span class="premium-brand-icon"><i class="fas fa-heart" aria-hidden="true"></i></span><span>Ксения Бодрихина</span></div>
+<div class="footer-logo"><span class="premium-brand-icon"><i aria-hidden="true" class="fas fa-heart"></i></span><span>Ксения Бодрихина</span></div>
 <p><strong>Семейный психолог в Риге.</strong> Консультации для пар и семей с использованием метода Готтмана. Бережный и профессиональный подход к диалогу, конфликтам и восстановлению доверия.</p>
 <div class="social-links">
 <a aria-label="Facebook" class="social-link" href="https://www.facebook.com/ksenija.obuhova" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-facebook-f icon"></i></a>
@@ -1612,57 +1506,37 @@
 <a aria-label="WhatsApp" class="social-link" href="https://wa.me/37126037277" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp icon"></i></a>
 <a aria-label="Telegram" class="social-link" href="https://t.me/ksenija_bodrihina" rel="noopener noreferrer" target="_blank"><i aria-hidden="true" class="fab fa-telegram-plane icon"></i></a>
 </div></div>
-<div class="footer-card"><h2 class="footer-title">Навигация</h2><ul class="footer-links"><li><a href="#about"><span class="premium-mini-icon rose" aria-hidden="true"><i class="fas fa-user"></i></span><span>О психологе</span></a></li>
-<li><a href="#services"><span class="premium-mini-icon violet" aria-hidden="true"><i class="fas fa-heart"></i></span><span>Услуги и цены</span></a></li>
-<li><a href="#testimonials"><span class="premium-mini-icon lilac" aria-hidden="true"><i class="fas fa-comment-dots"></i></span><span>Отзывы</span></a></li>
-<li><a href="#faq"><span class="premium-mini-icon rose" aria-hidden="true"><i class="fas fa-question"></i></span><span>Частые вопросы</span></a></li>
-<li><a href="#contact"><span class="premium-mini-icon violet" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></span><span>Контакты</span></a></li>
-<li><a href="/kvalifikaciya-gottman.html"><span class="premium-mini-icon lilac" aria-hidden="true"><i class="fas fa-award"></i></span><span>Квалификация</span></a></li></ul></div>
-<div class="footer-card"><h2 class="footer-title">Полезные материалы</h2><ul class="footer-links"><li><a href="#articles"><span class="premium-mini-icon violet" aria-hidden="true"><i class="fas fa-book-open"></i></span><span>Все статьи</span></a></li>
-<li><a href="/4_vsadnika"><span class="premium-mini-icon rose" aria-hidden="true"><i class="fas fa-bookmark"></i></span><span>4 всадника Апокалипсиса</span></a></li>
-<li><a href="/7_principov"><span class="premium-mini-icon lilac" aria-hidden="true"><i class="fas fa-star"></i></span><span>7 принципов счастья</span></a></li>
-<li><a href="/articles/den-surka"><span class="premium-mini-icon violet" aria-hidden="true"><i class="fas fa-sync"></i></span><span>«День сурка» в отношениях</span></a></li>
-<li><a href="/articles/on-ne-slyshit.html"><span class="premium-mini-icon rose" aria-hidden="true"><i class="fas fa-comments"></i></span><span>Он меня не слышит!</span></a></li>
-<li><a href="/game/"><span class="premium-mini-icon teal" aria-hidden="true"><i class="fas fa-home"></i></span><span>Домик отношений</span></a></li>
-<li><a href="#main-content"><span class="premium-mini-icon lilac" aria-hidden="true"><i class="fas fa-brain"></i></span><span>5 минут с психологом и тест</span></a></li></ul></div>
+<div class="footer-card"><h2 class="footer-title">Навигация</h2><ul class="footer-links"><li><a href="#about"><span aria-hidden="true" class="premium-mini-icon rose"><i class="fas fa-user"></i></span><span>О психологе</span></a></li>
+<li><a href="#services"><span aria-hidden="true" class="premium-mini-icon violet"><i class="fas fa-heart"></i></span><span>Услуги и цены</span></a></li>
+<li><a href="#testimonials"><span aria-hidden="true" class="premium-mini-icon lilac"><i class="fas fa-comment-dots"></i></span><span>Отзывы</span></a></li>
+<li><a href="#faq"><span aria-hidden="true" class="premium-mini-icon rose"><i class="fas fa-question"></i></span><span>Частые вопросы</span></a></li>
+<li><a href="#contact"><span aria-hidden="true" class="premium-mini-icon violet"><i class="fas fa-map-marker-alt"></i></span><span>Контакты</span></a></li>
+<li><a href="/kvalifikaciya-gottman"><span aria-hidden="true" class="premium-mini-icon lilac"><i class="fas fa-award"></i></span><span>Квалификация</span></a></li>
+<li><a href="/posle-izmeny-online/"><span aria-hidden="true" class="premium-mini-icon rose"><i class="fas fa-hand-holding-heart"></i></span><span>После измены: онлайн-консультация</span></a></li></ul></div>
+<div class="footer-card"><h2 class="footer-title">Полезные материалы</h2><ul class="footer-links"><li><a href="#articles"><span aria-hidden="true" class="premium-mini-icon violet"><i class="fas fa-book-open"></i></span><span>Все статьи</span></a></li>
+<li><a href="/4_vsadnika"><span aria-hidden="true" class="premium-mini-icon rose"><i class="fas fa-bookmark"></i></span><span>4 всадника Апокалипсиса</span></a></li>
+<li><a href="/7_principov"><span aria-hidden="true" class="premium-mini-icon lilac"><i class="fas fa-star"></i></span><span>7 принципов счастья</span></a></li>
+<li><a href="/articles/den-surka"><span aria-hidden="true" class="premium-mini-icon violet"><i class="fas fa-sync"></i></span><span>«День сурка» в отношениях</span></a></li>
+<li><a href="/articles/on-ne-slyshit"><span aria-hidden="true" class="premium-mini-icon rose"><i class="fas fa-comments"></i></span><span>Он меня не слышит!</span></a></li>
+<li><a href="/game/"><span aria-hidden="true" class="premium-mini-icon teal"><i class="fas fa-home"></i></span><span>Домик отношений</span></a></li>
+<li><a href="#main-content"><span aria-hidden="true" class="premium-mini-icon lilac"><i class="fas fa-brain"></i></span><span>5 минут с психологом и тест</span></a></li></ul></div>
 <div class="footer-card" id="contact" style="scroll-margin-top: 120px"><h2 class="footer-title">Контакты</h2>
 <div class="footer-contact">
 <div class="footer-contact-item"><i aria-hidden="true" class="fas fa-map-marker-alt"></i><span>Rīga, Krišjāņa Barona iela 63</span></div>
 <div class="footer-contact-item"><i aria-hidden="true" class="fas fa-phone"></i><a href="tel:+37126037277">+371 26 037 277</a></div>
 <div class="footer-contact-item"><i aria-hidden="true" class="fas fa-envelope"></i><a href="mailto:ks.obuhova@gmail.com">ks.obuhova@gmail.com</a></div>
-<div class="footer-contact-item"><i aria-hidden="true" class="fas fa-clock"></i><span><strong>Пн–Пт:</strong> 9:00–20:00<br><strong>Сб–Вс:</strong> 10:00–18:00</span></div>
+<div class="footer-contact-item"><i aria-hidden="true" class="fas fa-external-link-alt"></i><a href="https://www.b17.ru/ksenija_bodrihina/?prt=1407602" rel="noopener noreferrer" target="_blank">Анкета Ксении на B17.ru</a></div>
+<div class="footer-contact-item"><i aria-hidden="true" class="fas fa-clock"></i><span><strong>Пн–Пт:</strong> 9:00–20:00<br/><strong>Сб–Вс:</strong> 10:00–18:00</span></div>
 </div></div>
 </div>
 <div class="footer-info"><p>Приём ведётся в центре Риги. Консультации проводятся на русском и латышском языках.</p><p class="premium-disclaimer">Этот сайт не является официальным представительством The Gottman Institute. Ксения Бодрихина — независимый семейный психолог и психолог для пар, прошедшая обучение Gottman Level 1 и Level 2 и несет полную ответственность за предоставляемые услуги. The Gottman Institute не несет ответственности за оказанную вам помощь.</p></div>
-<div class="footer-bottom"><p>© 2026 Ксения Бодрихина. Все права защищены.</p><p class="footer-privacy"><a href="/privacy.html">Политика конфиденциальности</a></p>
+<div class="footer-bottom"><p>© 2026 Ксения Бодрихина. Все права защищены.</p><p class="footer-privacy"><a href="/privacy">Политика конфиденциальности</a></p>
 <div class="premium-footer-language"><span aria-current="page">RU</span><span aria-hidden="true">/</span><a href="/lv/">LV</a></div>
 </div>
 </div>
-</footer> <!-- Google tag (gtag.js): загружаем после первого взаимодействия или с большой задержкой -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  (function () {
-    var loaded = false;
-    function loadGtag() {
-      if (loaded) return;
-      loaded = true;
-      var s = document.createElement('script');
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17591249605';
-      s.async = true;
-      document.head.appendChild(s);
-      gtag('js', new Date());
-      gtag('config', 'AW-17591249605');
-    }
-    ['click','scroll','keydown','touchstart'].forEach(function (eventName) {
-      window.addEventListener(eventName, loadGtag, { once: true, passive: true });
-    });
-    setTimeout(loadGtag, 6000);
-  })();
-</script>
-<script defer src="articles-data.js"></script>
-<script defer src="script_gottman_conversion.js"></script>
-
+</footer>
+<script defer="" src="articles-data.js"></script>
+<script defer="" src="script_gottman_conversion.js?v=20261226-hero"></script>
 <div aria-label="Быстрая запись" class="mobile-sticky-cta" role="complementary"><a href="https://wa.me/37126037277?text=Здравствуйте!%20Хочу%20записаться%20на%20консультацию%20для%20пары" rel="noopener" target="_blank"><i aria-hidden="true" class="fab fa-whatsapp"></i> Записаться</a></div>
 <script>
 (function () {
@@ -1726,6 +1600,5 @@
   });
 })();
 </script>
-
-</body>
+<script defer="" src="/dialog.js?v=20261227-marks"></script><script defer src="/contact-measurement.js?v=20261223-3"></script></body>
 </html>

@@ -11,14 +11,28 @@
   src: url('../fonts/inter/inter-v19-latin-regular.woff2') format('woff2');
   font-display: swap; /* ✅ И СЮДА ТОЖЕ */
 }
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/inter/inter-v19-latin-ext-regular.woff2') format('woff2');
+  font-display: swap; /* ✅ И СЮДА ТОЖЕ */
+;unicode-range:U+0100-0130,U+0132-0148,U+014A-0151,U+0154-01C3,U+01C5-0254,U+0256-027B,U+027E-0284,U+0286-0290,U+0292-02A4,U+02A6-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF}
 
 @font-face {
   font-family: 'Playfair Display';
   font-style: normal;
   font-weight: 700;
-  src: url('../fonts/playfair-display/playfair-display-v39-latin-700.woff2') format('woff2');
+  src: url('../fonts/playfair-display/playfair-display-v39-latin-regular.woff2') format('woff2');
   font-display: swap; /* ✅ САМОЕ ВАЖНОЕ ИСПРАВЛЕНИЕ */
 }
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/playfair-display/playfair-display-v39-latin-ext-regular.woff2') format('woff2');
+  font-display: swap; /* ✅ САМОЕ ВАЖНОЕ ИСПРАВЛЕНИЕ */
+;unicode-range:U+0100-0101,U+0103-0130,U+0132-0151,U+0154-017F,U+018F,U+0192,U+01A0-01A1,U+01AF-01B0,U+01B7,U+01CD-01CE,U+01D3-01D4,U+01E4-01E9,U+01EE-01EF,U+01F4-01F5,U+01FE-01FF,U+0218-021B,U+021E-021F,U+0237,U+0259,U+0292,U+02C7,U+02DD,U+1E80-1E85,U+1E9E,U+1EF2-1EF9,U+2020,U+20B9}
 
 /* ======================================= */
 /* === ИСПРАВЛЕНИЕ СМЕЩЕНИЯ ШРИФТОВ (CLS) === */

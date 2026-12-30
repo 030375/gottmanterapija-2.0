@@ -26,21 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 2. ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЙ ===
-    function initProgressiveImage() { 
-        const heroImage = document.querySelector('.progressive-image');
-        if (!heroImage) return;
-
-        const highResImage = new Image();
-        highResImage.onload = () => {
-            heroImage.src = heroImage.dataset.src;
-            if (heroImage.dataset.srcset) heroImage.srcset = heroImage.dataset.srcset;
-            heroImage.classList.add('loaded');
-        };
-        highResImage.src = heroImage.dataset.src;
-        if (heroImage.dataset.srcset) highResImage.srcset = heroImage.dataset.srcset;
-    }
-
     // === 3. ПЛАВНЫЙ СКРОЛЛ ===
     function initSmoothScroll() {
         document.querySelectorAll('a[href^="#"]:not([href="#"]):not(.js-start-test-btn)').forEach(anchor => {
@@ -54,48 +39,18 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 4. ОТСЛЕЖИВАНИЕ КОНВЕРСИЙ (WhatsApp) ===
-    function initConversionTracking() {
-        document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
-            link.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                const url = link.getAttribute('href');
-                let eventLabel = 'whatsapp_click';
-                if (url.includes('pāru')) eventLabel = 'whatsapp_couple';
-                else if (url.includes('individuā')) eventLabel = 'whatsapp_individual';
-                
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Konversija',
-                    'event_label': eventLabel
-                });
-            });
-        });
-
-        document.querySelectorAll('.js-start-test-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Konversija',
-                    'event_label': 'Testa_klikšķis'
-                });
-            });
-        });
-    }
+    // Contact measurement handled by /contact-measurement.js.
 
     // === 5. ИНИЦИАЛИЗАЦИЯ ===
     initMobileMenu();
-    initProgressiveImage();
     initSmoothScroll();
-    initConversionTracking();
 
     // Ленивая загрузка секций (оставляем вашу логику, она отличная)
-    const lazySections = [
+    initTestModal(); initArticleLoader(); const lazySections = [
         { id: 'diploma-carousel', init: initCarousel },
-        { id: 'testModal', init: initTestModal },
+        
         { id: 'faq', init: initFaqAccordion },
-        { id: 'articles', init: initArticleLoader }
+        
     ];
 
     const observer = new IntersectionObserver((entries, obs) => {
@@ -256,12 +211,12 @@ document.addEventListener('DOMContentLoaded', function () {
         if (!testModal || !closeTestBtn || !testContent || !allTestButtons.length) return;
 
         const questions =[
-            { q: "Cik bieži jūtaties saprasts vai saprasta savā pārī?", opts:["Gandrīz vienmēr", "Dažreiz", "Reti", "Nekad"] },
+            { q: "Cik bieži jūtat, ka partneris jūs saprot?", opts:["Gandrīz vienmēr", "Dažreiz", "Reti", "Nekad"] },
             { q: "Cik bieži jūs strīdaties?", opts:["Ļoti reti", "Dažreiz, bet ātri izlīgstam", "Diezgan bieži", "Pastāvīgi"] },
-            { q: "Cik lielā mērā uzticaties partnerim?", opts:["Pilnībā", "Lielākoties", "Ar šaubām", "Gandrīz neuzticos"] },
-            { q: "Cik bieži jūs patīkami pavadāt laiku kopā?", opts:["Regulāri", "Dažreiz", "Reti", "Gandrīz nekad"] },
-            { q: "Cik atklāti jūs sarunājaties ar partneri?", opts:["Ļoti atklāti", "Drīzāk atklāti", "Drīzāk atturīgi", "Ļoti noslēgti"] },
-            { q: "Cik apmierināti esat ar pienākumu sadali attiecībās?", opts:["Pilnībā apmierināts", "Kopumā apmierināts", "Ir iebildumi", "Neapmierināts"] }
+            { q: "Cik ļoti uzticaties partnerim?", opts:["Pilnībā", "Lielākoties", "Ar šaubām", "Gandrīz neuzticos"] },
+            { q: "Cik bieži jums ir patīkami būt kopā?", opts:["Regulāri", "Dažreiz", "Reti", "Gandrīz nekad"] },
+            { q: "Cik brīvi varat runāt ar partneri par svarīgo?", opts:["Ļoti atklāti", "Drīzāk atklāti", "Drīzāk atturīgi", "Ļoti noslēgti"] },
+            { q: "Vai jums šķiet taisnīgi, kā sadalāt ikdienas pienākumus?", opts:["Pilnībā", "Lielākoties", "Ir iebildumi", "Nē"] }
         ];
 
         function startRelationshipTest() {
@@ -295,9 +250,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 if (score >= 18) { resultText = 'Attiecībās daudz stipro pušu'; recommendation = 'Jūsu atbildes liecina par vairākām attiecību stiprajām pusēm. Turpiniet rūpēties par savstarpējo saikni.'; }
                 else if (score >= 12) { resultText = 'Daudz stipro pušu attiecībās'; recommendation = 'Attiecībās ir stiprās puses, kā arī tēmas, par kurām varat turpināt sarunāties.'; }
                 else if (score >= 6) { resultText = 'Ir grūtības, ko vērts pārrunāt'; recommendation = 'Atbildes norāda uz grūtībām, kuras var būt vērtīgi izrunāt ar psiholoģi.'; }
-                else { resultText = 'Attiecībās ir nopietnas grūtības'; recommendation = 'Atbildes var liecināt par nopietnu spriedzi. Apsveriet iespēju saņemt profesionālu atbalstu.'; }
+                else { resultText = 'Ir jautājumi, par kuriem vērts parunāt'; recommendation = 'Pēc jūsu atbildēm šķiet, ka ir vairākas tēmas, kuras būtu vērtīgi pārrunāt ar psihologu.'; }
 
-                testContent.innerHTML = `<div class="test-results"><h3>Testa rezultāti</h3><p>Jūsu rezultāts: <strong>${resultText}</strong></p><p>${recommendation}</p><div class="test-actions"><a href="https://wa.me/37126037277?text=Labdien!%20V%C4%93los%20pieteikties%20konsult%C4%81cijai" class="btn btn-primary" target="_blank">Pieteikties konsultācijai</a><button class="btn btn-outline" id="restartTest">Pildīt testu vēlreiz</button></div></div>`;
+                testContent.innerHTML = `<div class="test-results"><h3>Testa rezultāti</h3><p>Jūsu rezultāts: <strong>${resultText}</strong></p><p>${recommendation}</p><p>Šis ir pašrefleksijas uzdevums, nevis validēts tests vai diagnoze. Atbildes netiek saglabātas vai nosūtītas.</p><div class="test-actions"><a href="https://wa.me/37126037277?text=Labdien!%20V%C4%93los%20pieteikties%20konsult%C4%81cijai" class="btn btn-primary" target="_blank">Pieteikties konsultācijai</a><button class="btn btn-outline" id="restartTest">Pildīt testu vēlreiz</button></div></div>`;
                 document.getElementById('restartTest').addEventListener('click', startRelationshipTest);
             }
             showQuestion();
@@ -419,7 +374,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     </div>
                     <div class="article-content">
                         <p>${description}</p>
-                        <a class="read-more-btn" href="${url}">Lasīt rakstu (RU)</a>
+                        <a class="read-more-btn" href="${url}">Lasīt rakstu</a>
                     </div>
                 </article>`;
         }
@@ -507,28 +462,3 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 });
-
-// =================================================================================
-// === 5. ГЛОБАЛЬНАЯ ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЯ (Fallback) =================
-// =================================================================================
-const topHeroImage = document.querySelector('.progressive-image');
-
-if (topHeroImage) {
-  // Создаем в памяти новое изображение, чтобы загрузить его в фоне
-  const highResImage = new Image();
-  const highResSrc = topHeroImage.dataset.src;
-  const highResSrcset = topHeroImage.dataset.srcset;
-
-  // Как только качественное изображение загрузится в памяти...
-  highResImage.onload = function() {
-    // ...подменяем атрибуты у видимого изображения
-    topHeroImage.src = highResSrc;
-    if (highResSrcset) topHeroImage.srcset = highResSrcset;
-    // И добавляем класс для удаления размытия
-    topHeroImage.classList.add('loaded');
-  };
-
-  // Запускаем загрузку качественного изображения в памяти
-  highResImage.src = highResSrc;
-  if (highResSrcset) highResImage.srcset = highResSrcset;
-}

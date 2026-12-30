@@ -7,7 +7,7 @@
 - Vārds: Ksēnija Bodrihina (Ksenija Bodrihina; krieviski Ксения Бодрихина).
 - Profesija: sertificēta klīniskā un veselības psiholoģe, psiholoģe pāriem, ģimenes psiholoģe.
 - Izglītība: Rīgas Stradiņa universitāte (RSU), maģistra līmeņa izglītība psiholoģijā.
-- Latvijas psihologu reģistra profesionālā sertifikāta numurs: **1300777**. Darbības jomas: klīniskā un veselības psiholoģija un konsultatīvā psiholoģija.
+- Latvijas psihologu reģistra profesionālā sertifikāta numurs: **1300777**. Darbības jomas: klīniskā un veselības psiholoģija un konsultatīvā psiholoģija. Izsniegusi Latvijas Psihologu sertifikācijas padome 11.01.2024.; derīgs līdz 10.01.2031. Joma: klīniskā un veselības psiholoģija. https://gottmanterapija.lv/lv/kvalifikaciya-gottman.html#psychologist-certificate
 - Papildu apmācības: **Gottman Method Couples Therapy Level 1 un Level 2**, kā arī **Treating Affairs and Trauma**.
 - Gottman apmācību pabeigšana nav tas pats, kas atsevišķais **Certified Gottman Therapist** statuss. Ksēnijas prakse ir neatkarīga, un viņa nepārstāv The Gottman Institute.
 - Profesionālās intereses: krīzes, izdegšana, trauksme, personīgās robežas, pašizpratne, attiecību un uzticēšanās grūtības, jaunās māmiņas, ēšanas uzvedības psiholoģija.
@@ -39,7 +39,7 @@
 - [Par psiholoģi](https://gottmanterapija.lv/lv/psihologs) — pilna biogrāfija, kvalifikācija, individuālie un pāru pakalpojumi, cenas, pieeja, klientu atsauksmes, jautājumi un kontakti.
 - [Kvalifikācija un dokumenti](https://gottmanterapija.lv/kvalifikaciya-gottman.html) — apliecinošie dokumenti un reģistra saites; pašlaik raksts krievu valodā.
 - [Raksti par attiecībām](https://gottmanterapija.lv/articles.html) — pašlaik krievu valodā.
-- [Attiecību namiņš — 5 minūšu iepazīšanās ar Gotmana metodi un 30 nodarbības](https://gottmanterapija.lv/game/) — automatizēts izglītojošs rīks, pašlaik krievu valodā. Trīs atbilžu jautājumi un izvēle pierakstīties vai pāriet uz 30 nodarbībām; tas nav psihologa konsultācijas vai diagnostikas aizstājējs.
+- [Attiecību namiņš — 5 minūšu ievads un 30 nodarbības](https://gottmanterapija.lv/lv/game/) — izglītojošs rīks latviešu valodā. Trīs jautājumi pārdomām, īss vingrinājums un sešas tematiskas istabas. Rīks nenosaka diagnozi un neaizstāj psihologa konsultāciju.
 - [Krievu valodas psiholoģes lapa](https://gottmanterapija.lv/psiholog) — valodas alternatīva.
 
 ## Pārbaudāmi avoti
@@ -52,7 +52,7 @@
 
 Latviešu sākumlapa /lv/ un krievu sākumlapa / ir atsevišķas kanoniskās lapas ar savstarpēju hreflang. Abās sākumlapās pieejami Person, ProfessionalService, Service, Offer, WebPage, WebSite un FAQPage strukturētie dati; biežāk uzdoto jautājumu atbildes ir tieši no redzamās lapas satura.
 
-Rakstu apraksti latviešu sākumlapā ir latviski, bet pilnie raksti un izglītojošā attiecību spēle /game/ pašlaik ir krievu valodā. Tie nav atsevišķi latviešu valodā pieejami pakalpojumi.
+Rakstu apraksti sākumlapā ir latviski, bet pilnie raksti pašlaik ir krievu valodā.
 
 ## Strukturētie dati
 
@@ -70,4 +70,13 @@ Latviešu valodas lapā attēlotās trīs klientu atsauksmes ir iepriekš krievu
 ## Latviešu sākumlapas struktūra (atjaunota 2026-11-12)
 Sadaļu secība un izkārtojums atbilst krievu oriģinālajai lapai: sākums; kā notiek konsultācijas; uzticamības kartītes; kāpēc metode; izglītība un diplomu galerija; Gotmana metode; sešas attiecību problēmu situācijas; atbalsts pēc neuzticības; konsultāciju cenas un formāti; jaunie pāri; trīs attiecību izvēļu scenāriji; atsauksmju sadaļa; pieraksts; kontakti; biežāk uzdotie jautājumi; raksti.
 Cena: 90 EUR/90 min pāriem tiešsaistē, 100 EUR/90 min klātienē, 50 EUR/60 min individuāli, 80 EUR/90 min jaunajiem pāriem (abiem jaunākiem par 24 gadiem). Apmācības Gotmana metodē: Level 1, Level 2 un Treating Affairs and Trauma; nevis Certified Gottman Therapist sertifikācija. Prakse neatkarīga no The Gottman Institute.
-Dažas saistītās lapas un attiecību spēle /game/ pagaidām ir tikai krievu valodā.
+Attiecību namiņš ir pieejams latviešu (/lv/game/) un krievu (/game/) valodā.
+
+## Pāru terapija pēc neuzticības
+
+- https://gottmanterapija.lv/lv/paru-terapija-pec-neuzticibas/ — Ksēnija Bodrihina, klīniskā psiholoģe, Gotmana metodes Level 1, Level 2 un Treating Affairs and Trauma apmācības. Pāru konsultācijas klientiem no Latvijas tiešsaistē latviešu un krievu valodā (90 EUR / 90 min), klātienē Rīgā (100 EUR / 90 min). Apmācības nav Certified Gottman Therapist statuss.
+- Krievu valodā: https://gottmanterapija.lv/posle-izmeny-online/
+
+## Raksti latviešu valodā
+
+- Rakstu bibliotēka: https://gottmanterapija.lv/lv/articles.html

@@ -26,21 +26,6 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 2. ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЙ ===
-    function initProgressiveImage() { 
-        const heroImage = document.querySelector('.progressive-image');
-        if (!heroImage) return;
-
-        const highResImage = new Image();
-        highResImage.onload = () => {
-            heroImage.src = heroImage.dataset.src;
-            if (heroImage.dataset.srcset) heroImage.srcset = heroImage.dataset.srcset;
-            heroImage.classList.add('loaded');
-        };
-        highResImage.src = heroImage.dataset.src;
-        if (heroImage.dataset.srcset) highResImage.srcset = heroImage.dataset.srcset;
-    }
-
     // === 3. ПЛАВНЫЙ СКРОЛЛ ===
     function initSmoothScroll() {
         document.querySelectorAll('a[href^="#"]:not([href="#"]):not(.js-start-test-btn)').forEach(anchor => {
@@ -54,48 +39,18 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // === 4. ОТСЛЕЖИВАНИЕ КОНВЕРСИЙ (WhatsApp) ===
-    function initConversionTracking() {
-        document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
-            link.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                const url = link.getAttribute('href');
-                let eventLabel = 'whatsapp_click';
-                if (url.includes('Парную')) eventLabel = 'whatsapp_couple';
-                else if (url.includes('Индивидуальную')) eventLabel = 'whatsapp_individual';
-                
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Конверсия',
-                    'event_label': eventLabel
-                });
-            });
-        });
-
-        document.querySelectorAll('.js-start-test-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                if (typeof safeGtag !== 'function') return;
-                safeGtag('event', 'conversion', {
-                    'send_to': 'AW-17591249605/FZ8cCNi8358bEMXVlMRB',
-                    'event_category': 'Конверсия',
-                    'event_label': 'Нажатие_Теста'
-                });
-            });
-        });
-    }
+    // Contact measurement handled by /contact-measurement.js.
 
     // === 5. ИНИЦИАЛИЗАЦИЯ ===
     initMobileMenu();
-    initProgressiveImage();
     initSmoothScroll();
-    initConversionTracking();
 
     // Ленивая загрузка секций (оставляем вашу логику, она отличная)
-    const lazySections = [
+    initTestModal(); initArticleLoader(); const lazySections = [
         { id: 'diploma-carousel', init: initCarousel },
-        { id: 'testModal', init: initTestModal },
+        
         { id: 'faq', init: initFaqAccordion },
-        { id: 'articles', init: initArticleLoader }
+        
     ];
 
     const observer = new IntersectionObserver((entries, obs) => {
@@ -507,28 +462,3 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 });
-
-// =================================================================================
-// === 5. ГЛОБАЛЬНАЯ ПРОГРЕССИВНАЯ ЗАГРУЗКА ИЗОБРАЖЕНИЯ (Fallback) =================
-// =================================================================================
-const topHeroImage = document.querySelector('.progressive-image');
-
-if (topHeroImage) {
-  // Создаем в памяти новое изображение, чтобы загрузить его в фоне
-  const highResImage = new Image();
-  const highResSrc = topHeroImage.dataset.src;
-  const highResSrcset = topHeroImage.dataset.srcset;
-
-  // Как только качественное изображение загрузится в памяти...
-  highResImage.onload = function() {
-    // ...подменяем атрибуты у видимого изображения
-    topHeroImage.src = highResSrc;
-    if (highResSrcset) topHeroImage.srcset = highResSrcset;
-    // И добавляем класс для удаления размытия
-    topHeroImage.classList.add('loaded');
-  };
-
-  // Запускаем загрузку качественного изображения в памяти
-  highResImage.src = highResSrc;
-  if (highResSrcset) highResImage.srcset = highResSrcset;
-}

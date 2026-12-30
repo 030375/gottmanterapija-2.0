@@ -1,8 +1,11 @@
 /* Relationship House — brand-aligned interactive experience
    Visual identity shared with gottmanterapija.lv: Inter / Playfair, rose / violet / navy. */
 @font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url("/fonts/inter/inter-v19-latin-regular.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url("/fonts/inter/inter-v19-latin-ext-regular.woff2") format("woff2");unicode-range:U+0100-0130,U+0132-0148,U+014A-0151,U+0154-01C3,U+01C5-0254,U+0256-027B,U+027E-0284,U+0286-0290,U+0292-02A4,U+02A6-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF}
 @font-face{font-family:"Inter";font-weight:700;font-style:normal;font-display:swap;src:url("/fonts/inter/inter-v19-latin-700.woff2") format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-style:normal;font-display:swap;src:url("/fonts/inter/inter-v19-latin-ext-700.woff2") format("woff2");unicode-range:U+0100-0130,U+0132-0148,U+014A-0151,U+0154-01C3,U+01C5-0254,U+0256-027B,U+027E-0284,U+0286-0290,U+0292-02A4,U+02A6-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00,U+1D0D,U+1D1B,U+1D43,U+1D47-1D49,U+1D4D,U+1D4F-1D50,U+1D52,U+1D56-1D58,U+1D5B,U+1D62-1D65,U+1D9C,U+1DA0,U+1DBB,U+1DBF,U+1E00-1E9B,U+1E9D-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20AF,U+20B1-20B5,U+20B8-20BA,U+20BC-20BF,U+2113,U+2C7C,U+2C7F,U+A7FF}
 @font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url("/fonts/playfair-display/playfair-display-v39-latin-regular.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-weight:700;font-display:swap;src:url("/fonts/playfair-display/playfair-display-v39-latin-ext-regular.woff2") format("woff2");unicode-range:U+0100-0101,U+0103-0130,U+0132-0151,U+0154-017F,U+018F,U+0192,U+01A0-01A1,U+01AF-01B0,U+01B7,U+01CD-01CE,U+01D3-01D4,U+01E4-01E9,U+01EE-01EF,U+01F4-01F5,U+01FE-01FF,U+0218-021B,U+021E-021F,U+0237,U+0259,U+0292,U+02C7,U+02DD,U+1E80-1E85,U+1E9E,U+1EF2-1EF9,U+2020,U+20B9}
 :root{--ink:#0f172a;--accent:#e11d48;--accent-dark:#be123c;--rose-light:#fff1f2;--soft:#fff8fa;--line:#f2dfe6;--cream:#fffafc;--brand-purple:#7e22ce;--muted-text:#64748b;--shadow:0 20px 65px rgba(93,34,60,.09)}
 html{scroll-behavior:smooth;scroll-padding-top:22px}
 body{font-family:"Inter",system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);font-size:16px;line-height:1.65;background:radial-gradient(ellipse at 9% 5%,#ffe8ef 0,transparent 30%),radial-gradient(ellipse at 94% 18%,#f5ebff 0,transparent 34%),#fffafa;min-width:320px}
@@ -68,12 +71,10 @@ a{color:var(--accent-dark)}
 .mini-progress span{background:linear-gradient(90deg,#e11d48,#a638aa);border-radius:30px}
 .mini-answers{display:grid;gap:11px;margin:22px 0}
 .mini-answers .answer{display:flex;align-items:center;gap:13px;width:100%;min-height:67px;border:1px solid #e9d7df;border-radius:15px;padding:13px 16px;background:#fff;box-shadow:0 4px 12px #e9d0da12;color:#243149;cursor:pointer;transition:all .18s;text-align:left;font-size:14px}
-.mini-answers .answer-index{display:grid;place-items:center;min-width:30px;height:30px;border-radius:10px;background:#fff0f4;color:#b73b63;font-size:13px;font-weight:800}
 .mini-answers .answer-copy{flex:1}
 .mini-answers .answer-check{width:22px;height:22px;border:1.5px solid #e5bacb;border-radius:50%;display:grid;place-items:center;flex:none;font-size:12px}
 .mini-answers .answer:hover:not(:disabled),.mini-answers .answer:focus-visible{border-color:#df7297;background:#fff8fb;transform:translateY(-1px)}
 .mini-answers .answer.selected{background:#fff1f5;border:2px solid #db4775;color:#801c46;box-shadow:0 7px 17px #e6508730}
-.mini-answers .answer.selected .answer-index{background:#e11d48;color:white}
 .mini-answers .answer.selected .answer-check{background:#e11d48;border-color:#e11d48;color:white}
 .mini-answers .answer:disabled{cursor:default;opacity:.85}
 .mini-answers .answer.selected:disabled{opacity:1}
@@ -137,3 +138,8 @@ a{color:var(--accent-dark)}
 @media(max-width:740px){.trainer-nav{min-height:64px}.nav-links-trainer .nav-method{display:none}.hero{grid-template-columns:1fr;gap:25px;padding:34px 0}.hero-art{min-height:240px;max-width:520px;width:100%;margin:auto}.hero-art svg{max-height:275px}.float-label.top{top:16px}.float-label.bottom{bottom:16px}.intro-options{grid-template-columns:1fr}.intro-options button{min-height:89px;flex-direction:row;align-items:center;padding:15px 46px 15px 14px}.topic-icon{width:52px;height:52px;flex:none}.topic-copy{flex:1}.topic-arrow{right:15px;bottom:35px}.learning-section .lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-section .lesson{min-height:155px}}
 @media(max-width:520px){.wrap{padding-left:15px;padding-right:15px}.trainer-nav{gap:8px}.trainer-brand{font-size:13px}.brand-mark{height:36px;width:36px;font-size:18px}.nav-links-trainer a{font-size:12px}.nav-links-trainer{gap:10px}.hero{padding:27px 0}.hero h1{font-size:clamp(2rem,10vw,2.75rem)}.hero .subtitle{font-size:15px}.hero-actions{display:grid;grid-template-columns:1fr}.hero-art{min-height:215px;border-radius:24px}.hero-art svg{max-height:237px}.float-label{font-size:10px;padding:7px 10px}.intro{padding:20px 17px;border-radius:23px}.intro-profile{grid-template-columns:58px 1fr;gap:10px;padding:12px}.intro-profile img{height:58px;width:58px}.intro-profile h2{font-size:22px}.intro-profile .intro-note{font-size:11px}.intro-result{padding:20px 15px}.intro-result .mini-actions{grid-template-columns:1fr}.mini-actions>*{min-height:50px!important}.learning-section{padding:18px 14px;border-radius:23px}.learning-section .lessons{grid-template-columns:1fr}.learning-section .lesson{flex-direction:row;min-height:105px;gap:14px;align-items:center}.learning-section .lesson span:first-child{flex:none}.learning-section .lesson strong{font-size:14px}.learning-section .panel{padding:19px 14px}.site-footer{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important;transform:none!important}}
+
+/* Keep guidance beside the choice it describes. */
+.wrap .answer-hint{margin:12px 0 16px;padding:12px 16px;border-radius:14px;background:#fff0f5;color:#63324a;font-size:15px;line-height:1.55;text-align:left}
+.answer-hint strong{display:block;color:#8f224e}
+.mini-answers .answer.selected .answer-check{box-shadow:inset 0 0 0 4px white}

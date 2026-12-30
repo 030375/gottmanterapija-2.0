@@ -1,115 +1,132 @@
-// articles-data.js
-// Единый список статей сайта.
-// Как добавить новую статью:
-// 1) Создайте HTML-файл статьи в папке /articles/.
-// 2) Скопируйте новый объект в начало массива ARTICLES.
-// 3) Заполните title, description, url, date, category, readingTime, keywords.
-// Главная страница автоматически покажет последние статьи, а articles.html покажет весь каталог.
 window.ARTICLES = [
-  { title: "Ja pāris nolēmis šķirties: kā psiholoģe palīdz saglabāt cieņu",
-    description: "Kā psiholoģe palīdz izprast attiecību nākotni, apgūt saudzīgu saziņu un vienoties par robežām arī šķiršanās laikā.",
-    url: "/articles/esli-para-reshaet-rasstatsya.html", date: "2026-11-06", category: "Attiecību krīze",
-    readingTime: "6 min", featured: true,
-    keywords: [] },
-
   {
-    title: "Ģimenes psiholoģe vai ģimenes terapeits: kad attiecībām vajadzīgs atbalsts?",
-    description: "Kad vērts konsultēties ar ģimenes psiholoģi: ne tikai krīzē, bet arī attiecību stiprināšanai. Gotmana metode un cieņpilns atbalsts.",
-    url: "/articles/semejnyj-psiholog-ili-terapevt.html",
-    date: "2026-07-03",
-    category: "Ģimenes konsultācijas",
-    readingTime: "7 min",
-    featured: true,
-    keywords: []
+    "title": "Ja pāris domā par šķiršanos: kā var palīdzēt psihologs",
+    "description": "Nav jāizlemj, vai palikt kopā, pirms pirmās konsultācijas. Par sarunām, robežām un vienošanos arī šķiršanās laikā.",
+    "url": "/lv/articles/ja-paris-nolemj-skirties.html",
+    "date": "2026-12-29",
+    "category": "Attiecību krīze",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Psiholoģe pāriem Rīgā: kāpēc vērsties pēc palīdzības, ja joprojām mīlat viens otru?",
-    description: "Kā saprast, ka attiecībām vajadzīgs atbalsts, pat ja mīlestība joprojām ir? Konflikti, distance un saziņas prasmes.",
-    url: "/articles/psiholog-dlya-par-riga.html",
-    date: "2026-07-03",
-    category: "Psiholoģe pāriem",
-    readingTime: "8 min",
-    featured: true,
-    keywords: []
+    "title": "Ģimenes psihologs vai terapeits: kad vērts meklēt palīdzību?",
+    "description": "Ne vienmēr ir jāgaida krīze. Kā pamanīt, ka attiecībās vajadzīga saruna un profesionāls atbalsts.",
+    "url": "/lv/articles/kad-versties-pie-gimenes-psihologa.html",
+    "date": "2026-12-29",
+    "category": "Pāru konsultācijas",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Gotmana metode: kā veidot attiecības, kuras nesagrauj konflikti",
-    description: "Gotmana metode saprotami: kā veidot uzticēšanos, pārvaldīt konfliktus un stiprināt tuvību pārī.",
-    url: "/articles/metod-gottmana-dlya-otnoshenij.html",
-    date: "2026-07-03",
-    category: "Gotmana metode",
-    readingTime: "8 min",
-    featured: true,
-    keywords: []
+    "title": "Pāru psihologs Rīgā: kāpēc nākt, ja vēl mīlat viens otru?",
+    "description": "Par to, kāpēc mīlestība pati par sevi neatrisina atkārtotus strīdus un kā palīdz pāru konsultācija.",
+    "url": "/lv/articles/psihologs-pariem-riga.html",
+    "date": "2026-12-29",
+    "category": "Pāru konsultācijas",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Emocionāla distance pārī: kāpēc esat blakus, bet ne kopā",
-    description: "Kāpēc partneri atsvešinās, kā atjaunot saikni un kad noder ģimenes psiholoģes palīdzība.",
-    url: "/articles/emocionalnaya-distanciya-v-pare.html",
-    date: "2026-07-03",
-    category: "Attiecības",
-    readingTime: "7 min",
-    featured: true,
-    keywords: []
+    "title": "Gotmana metode: kā saglabāt tuvību arī tad, kad domas atšķiras",
+    "description": "Ko Gotmana pieeja nozīmē ikdienā: draudzība, strīdi, uzticēšanās un kopīga dzīve.",
+    "url": "/lv/articles/gotmana-metode-attiecibam.html",
+    "date": "2026-12-29",
+    "category": "Gotmana metode",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Kā izlīgt pēc strīda: 5 soļi pēc Gotmana metodes",
-    description: "Praktiski ieteikumi sarunai pēc strīda, abu partneru skatījuma atzīšanai un nākamā soļa saskaņošanai.",
-    url: "/articles/kak-pomiritsya-posle-ssory.html",
-    date: "2026-07-01",
-    category: "Konflikti",
-    readingTime: "8 min",
-    featured: true,
-    keywords: []
+    "title": "Emocionāla distance: dzīvojat blakus, bet jūtaties tālu",
+    "description": "Kā pamazām rodas atsvešināšanās, kā atkal sākt sarunu un kad noder pāru psihologa palīdzība.",
+    "url": "/lv/articles/emocionala-distance-pari.html",
+    "date": "2026-12-29",
+    "category": "Attiecības",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Partneris nevēlas iet pie psiholoģes: ko darīt?",
-    description: "Kā bez spiediena pārrunāt konsultāciju iespējas un sākt ar savām vajadzībām un drošāku saziņu pārī.",
-    url: "/articles/partner-ne-hochet-k-psihologu.html",
-    date: "2026-06-30",
-    category: "Pāru konsultācijas",
-    readingTime: "7 min",
-    featured: true,
-    keywords: []
+    "title": "Kā izlīgt pēc strīda: pieci soļi pēc Gotmana metodes",
+    "description": "Kā runāt pēc strīda, uzklausīt partneri un vienoties, ko darīt citādi nākamreiz.",
+    "url": "/lv/articles/ka-izligt-pec-strida.html",
+    "date": "2026-12-29",
+    "category": "Konflikti",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "5 kļūdas attiecībās, kas nemanāmi grauj uzticēšanos",
-    description: "Piecas izplatītas kļūdas, kas pakāpeniski mazina uzticēšanos: jūtu noniecināšana, klusēšana, mājieni un citi ieradumi.",
-    url: "/articles/5_sohibok.html",
-    date: "2026-06-29",
-    category: "Uzticēšanās",
-    readingTime: "7 min",
-    featured: true,
-    keywords: []
+    "title": "Partneris nevēlas iet pie psihologa: ar ko sākt?",
+    "description": "Kā piedāvāt pāru konsultāciju bez spiediena un ko darīt, ja otrs vēl nav gatavs.",
+    "url": "/lv/articles/partneris-negrib-iet-pie-psihologa.html",
+    "date": "2026-12-29",
+    "category": "Pāru konsultācijas",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Gotmana metode — vienkāršiem vārdiem",
-    description: "Kā pētniecībā balstīta pieeja palīdz izprast atkārtotus konfliktus un atjaunot tuvību.",
-    url: "/articles/metod_gotmana.html",
-    date: "2026-06-28",
-    category: "Gotmana metode",
-    readingTime: "8 min",
-    featured: false,
-    keywords: []
+    "title": "Pieci ieradumi, kas nemanāmi mazina uzticēšanos",
+    "description": "Mazas ikdienas lietas, kas var attālināt partnerus, un piemēri, ko var mēģināt darīt citādi.",
+    "url": "/lv/articles/piecas-kludas-uzticesanas.html",
+    "date": "2026-12-29",
+    "category": "Uzticēšanās",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "Viņš mani nedzird!",
-    description: "Kāpēc partneri pārstāj uzklausīt viens otru un kā atgriezt mierīgu sarunu.",
-    url: "/articles/on-ne-slyshit.html",
-    date: "2026-06-27",
-    category: "Saziņa",
-    readingTime: "6 min",
-    featured: false,
-    keywords: []
+    "title": "Gotmana metode vienkāršā valodā",
+    "description": "Septiņi attiecību mājas stāvi, četri sarunu ieradumi un mazi soļi, ar kuriem sākt.",
+    "url": "/lv/articles/gotmana-metode-vienkarsiem-vardiem.html",
+    "date": "2026-12-29",
+    "category": "Gotmana metode",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   },
   {
-    title: "«Murkšķa diena» attiecībās",
-    description: "Kāpēc pāris atkal un atkal nonāk vienā un tajā pašā strīdu scenārijā un kā to pamanīt.",
-    url: "/articles/den-surka",
-    date: "2026-06-26",
-    category: "Krīze pārī",
-    readingTime: "6 min",
-    featured: false,
-    keywords: []
+    "title": "Kad partneris neklausās: kā pārtraukt ierasto strīdu",
+    "description": "Kāpēc viens sāk pārmest, otrs noslēdzas, un kā sarunā iesaistīties citādi.",
+    "url": "/lv/articles/kad-partneris-neklausas.html",
+    "date": "2026-12-29",
+    "category": "Saziņa",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
+  },
+  {
+    "title": "Kāpēc mēs atkal strīdamies par vienu un to pašu?",
+    "description": "Kad ikdienišķs sīkums pāraug vecā strīdā. Kā pamanīt kritiku, aizstāvēšanos, nicinājumu un klusēšanu.",
+    "url": "/lv/articles/kapec-vienadi-stridi.html",
+    "date": "2026-12-29",
+    "category": "Konflikti",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
+  },
+  {
+    "title": "Četri Apokalipses jātnieki attiecībās",
+    "description": "Četri sarunu ieradumi, kas var traucēt kontaktam, un vienkārši piemēri, ko darīt to vietā.",
+    "url": "/lv/articles/cetri-apokalipses-jatnieki.html",
+    "date": "2026-12-29",
+    "category": "Gotmana metode",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
+  },
+  {
+    "title": "Septiņi stipru attiecību principi pēc Gotmana",
+    "description": "Kā ikdienā kopt draudzību, sapratni un sadarbību attiecībās.",
+    "url": "/lv/articles/septini-attiecibu-principi.html",
+    "date": "2026-12-29",
+    "category": "Gotmana metode",
+    "readingTime": "1 min",
+    "featured": false,
+    "keywords": []
   }
 ];
